@@ -1,0 +1,46 @@
+{
+ "tag": "BEARING CARE",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Skates feel slow? Check before you buy",
+   "sub": "Find the real cause of drag, noise and grinding"
+  },
+  {
+   "type": "diagram",
+   "title": "Start with the spin test",
+   "svg_index": 0,
+   "caption": "Flick each wheel, watch and listen, and let the result point you at the cause."
+  },
+  {
+   "type": "point",
+   "title": "Stops at once, no noise",
+   "body": "Usually an over tightened axle or a missing spacer. Back the axle off and check the spacer first."
+  },
+  {
+   "type": "point",
+   "title": "Dry hiss or grinding",
+   "body": "Grit inside the bearing. Clean it, dry it fully, then add one drop of skate oil."
+  },
+  {
+   "type": "point",
+   "title": "Slow right after oiling",
+   "body": "Too much oil or the wrong oil. Clean it out and use a single drop of a light skate oil."
+  },
+  {
+   "type": "point",
+   "title": "One wheel scuffs",
+   "body": "That wheel is touching the frame or is badly worn. Rotate or replace it."
+  },
+  {
+   "type": "quote",
+   "text": "Dirt can be cleaned, but damage cannot."
+  },
+  {
+   "type": "cta",
+   "title": "The full troubleshooting guide, step by step",
+   "body": "Link in bio"
+  }
+ ]
+}

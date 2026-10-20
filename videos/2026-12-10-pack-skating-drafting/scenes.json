@@ -1,0 +1,85 @@
+{
+  "title": "Pack Skating and Drafting for Inline Speed Racing: Slipstream, Position and When to Attack",
+  "url": "https://www.livelica.com/blogs/inline-speed-skating/pack-skating-and-drafting-for-inline-speed-racing-slipstream-position-and-when-to-attack",
+  "thumbnail_text": "Stop fighting the wind in the pack",
+  "article_html": "article.html",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Pack Skating and Drafting",
+      "sub": "Save your legs in the pack, then attack when it counts",
+      "chapter": "Why the pack decides races",
+      "narration": "You will learn how to draft in an inline pack, how to move up without wasting energy, and when to leave shelter and attack. Two skaters with the same legs, the same wheels and the same skin suit can finish a marathon minutes apart. Very often the difference is not fitness. It is where they chose to skate inside the pack. Inline speed racing is a game of air. The skater who hides from the wind all race will still be fresh when the sprint comes. Learn this, and you get more from the legs you already have."
+    },
+    {
+      "type": "points",
+      "heading": "Air is the real opponent",
+      "bullets": ["At race speed, wind is the biggest force", "More speed costs much more effort", "The front skater works the hardest", "A lone skater pays the full bill"],
+      "chapter": "Why air is the enemy",
+      "narration": "When you skate on the flat, most of your effort does not go into the ground. It goes into pushing a hole through the air in front of you. The faster you go, the harder the air pushes back. And it climbs steeply, not gently. So a small increase in speed needs a large increase in effort. That is why a lone skater off the front almost always gets swallowed by a relaxed pack. The pack shares the work of breaking the wind. The lone hero pays for it alone."
+    },
+    {
+      "type": "diagram",
+      "heading": "The calm pocket behind the leader",
+      "svg_index": 0,
+      "chapter": "How the draft works",
+      "narration": "Here is the draft. The lead skater pushes the air aside and leaves a calm pocket behind them. A skater tucked into that pocket holds the same speed for far less effort, because the air has already been moved out of the way. If you are in front, you are working hardest for the same speed. If you are tucked in behind, you slide into the calm. Learning to live in that pocket is the first skill of pack racing."
+    },
+    {
+      "type": "points",
+      "heading": "Sit in a draft safely",
+      "bullets": ["Ride close, but stay smooth", "Read three or four skaters ahead", "Stagger slightly to one side", "Control the gap with your body, not brakes"],
+      "chapter": "Sitting in a draft safely",
+      "narration": "The closer you follow, the more shelter you get. But closeness demands smoothness. A twitchy skater who lets wheels overlap will eventually clip the skater in front. Keep your eyes up and read three or four skaters ahead, so you see slowdowns early. Sit slightly to one side rather than nose to tail. If the skater ahead checks their speed, you have somewhere to go. To manage the gap, rise a little out of your tuck to slow gently, or drop lower to close it. Hard braking wastes the energy you came to save. Clean, oiled bearings that roll the same every stride also make your gap much easier to hold."
+    },
+    {
+      "type": "diagram",
+      "heading": "Move up the cheap way",
+      "svg_index": 1,
+      "chapter": "Moving up through the pack",
+      "narration": "You cannot win from the very back, and the rear is dangerous when a gap opens or a crash happens. This diagram shows two ways forward. Sprinting up the outside pays the full wind bill for a few places. Slotting through a gap the pack opens costs almost nothing. Watch for the moments the pack stretches, like a corner exit or a small surge. Gaps appear then. And always pick a target wheel before you leave your shelter, so you are exposed for only a second or two."
+    },
+    {
+      "type": "points",
+      "heading": "Taking your turn at the front",
+      "bullets": ["Keep turns short and steady", "Hold the speed, do not surge", "Pull off to one agreed side", "Rejoin on the last wheel at once"],
+      "chapter": "Taking your turn at the front",
+      "narration": "In a training group or a breakaway, nobody hides all day. A pace line only works when skaters share the wind. Keep your turn short, especially into a headwind. Hold the speed the group was already doing. A surge just splits the line and forces everyone behind you to chase. When your turn is done, move out to the agreed side, or the downwind side if there is a breeze. Ease off slightly and let the line slide past. Then tuck straight back in on the last wheel. The common mistake is easing off too much and drifting off the back. And in a breakaway, a skater who never comes through will soon find nobody will work with them."
+    },
+    {
+      "type": "diagram",
+      "heading": "Crosswinds move the shelter",
+      "svg_index": 2,
+      "chapter": "Crosswinds move the draft",
+      "narration": "On open roads the wind rarely comes straight at you. When it blows from the side, the calm pocket shifts downwind. The sheltered spot is now behind and beside the lead skater, not directly behind. Watch flags, trees or dust to read the wind. If you feel it from the left, shift slightly to the right of the skater ahead, and the reverse for a wind from the right. Skaters left strung out at the edge of a narrow road get dropped. Exposed crosswind stretches are a classic place for attacks, so move toward the front before you reach one."
+    },
+    {
+      "type": "points",
+      "heading": "Win position before the corner",
+      "bullets": ["Packs funnel to the inside line", "Outside line means a longer path", "Move up before the bend, not in it", "Quick edge changes hold a tight line"],
+      "chapter": "Reading the corners",
+      "narration": "On a road course or a banked track, corners are where positions change. A pack naturally funnels toward the inside line. The skater who arrives near the front and near the inside controls the group. If you are on the outside, you skate a longer path at the same speed, and that quietly costs you energy every lap. So spend your moving up effort before the corner. Then let the geometry work for you. Your setup matters here too. Longer frames and bigger wheels hold speed on the straights, while quick edge changes help you hold a tight line through the bend."
+    },
+    {
+      "type": "diagram",
+      "heading": "Your tuck is your shelter when you attack",
+      "svg_index": 3,
+      "chapter": "When and how to attack",
+      "narration": "The point of saving energy is to have something left when it matters. The best attacks come out of shelter. Sit calmly on a wheel, then accelerate hard past it before anyone can grab your draft, and commit fully. A half hearted move just tows the pack along. Strong moments are late in the race, out of the final corner, on a crosswind stretch, or just after a surge strings the pack out. Once you leave shelter, it is a pure fight against the air. As this diagram shows, standing tall turns your body into a wall, while a low tuck lets the air slip over your back. A close fitting suit helps for the same reason."
+    },
+    {
+      "type": "points",
+      "heading": "Race day rhythm",
+      "bullets": ["Early: settle in the front third", "Middle: move up with a target wheel", "Shift sides when the wind swings", "Late: one committed attack from shelter"],
+      "chapter": "Putting it together",
+      "narration": "A smart pack race has a rhythm. Early on, settle in and stay out of the wind, in the front third where it is safe and where the moves happen. Through the middle, move up in cheap steps, always with a target wheel. Shift to the sheltered side when the wind swings, and set up before every corner. In a breakaway, take short, steady turns and rejoin cleanly. And if you keep getting dropped while feeling strong, check your position before your fitness. The very back gets whipped around the corners. Then, when the race is on its knees, spend everything in one committed attack."
+    },
+    {
+      "type": "end",
+      "heading": "The wind is the real opponent",
+      "sub": "Full guide at livelica.com, link in the description",
+      "chapter": "The one idea to remember",
+      "narration": "Pack racing rewards the thinker. The wind is the real opponent, and the draft is your shelter. Every position you take is a choice about how much you pay to be there. Sit in, share the front fairly, follow the shelter when the wind swings, move up cheaply, and save one big effort for the moment the race is decided. The full guide, with frequently asked questions, is on the LiveLica blog. The link is in the description."
+    }
+  ]
+}

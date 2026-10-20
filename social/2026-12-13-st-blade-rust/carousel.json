@@ -1,0 +1,10 @@
+{"tag": "BLADE CARE", "article_html": "article.html", "slides": [
+ {"type":"cover","title":"Rust on your short track blades?","sub":"Most of it cleans off. Here is how."},
+ {"type":"point","title":"Surface rust or pitting?","body":"Tilt the blade under bright light. Dark broken spots on the edge line are pits. If orange on the flat lifts to grey steel under a fingernail, it is surface rust."},
+ {"type":"diagram","title":"The rust removal sequence","svg_index":1,"caption":"Five steps, coarse to fine, from drying and assessing to oiling the bare steel."},
+ {"type":"point","title":"Work the flats only","body":"Keep the stone flat on the tube with very light pressure. Skip sandpaper and steel wool, they scratch and can round your edge."},
+ {"type":"point","title":"Oil the bare steel","body":"Bare steel starts to oxidise the moment it is clean. Wipe a thin film of light machine oil over the whole blade, edges included."},
+ {"type":"point","title":"The two minute habit","body":"Wipe every drop off as you leave the ice. Hard guards are for walking only. Use a fabric soaker in the bag, never a wet guard."},
+ {"type":"quote","text":"Fresh surface rust wipes away in minutes."},
+ {"type":"cta","title":"The full five step routine and when to replace","body":"Link in bio"}
+]}

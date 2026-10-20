@@ -1,0 +1,10 @@
+{"tag": "BEARING CARE", "article_html": "article.html", "slides": [
+ {"type":"cover","title":"Can you use WD40 on skate bearings?","sub":"What your bearings really need from an oil"},
+ {"type":"point","title":"WD40 cleans, it does not lubricate","body":"It is mostly a water displacing solvent. It frees a stiff bearing, then flashes off and leaves it nearly dry, running metal on metal."},
+ {"type":"point","title":"Already sprayed a set? Recover it","body":"Flush in clean solvent, let every trace dry, then spin and listen. Smooth and quiet means the races are fine. Add one drop of bearing oil."},
+ {"type":"diagram","title":"Too thin, too thick, or just right","svg_index":1,"caption":"Too thin dries out mid session, too thick drags all session."},
+ {"type":"point","title":"One drop per bearing","body":"Put it on the balls, spin to spread the film and wipe off the excess. A flooded bearing collects grit."},
+ {"type":"point","title":"Ceramic bearings need oil too","body":"The balls are ceramic but the races are still steel. A dry ceramic bearing still wears and still feels slow."},
+ {"type":"quote","text":"Reach for it to clean, never to run."},
+ {"type":"cta","title":"The full guide to bearing oil","body":"Link in bio"}
+]}
