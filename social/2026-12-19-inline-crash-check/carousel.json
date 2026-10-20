@@ -1,0 +1,47 @@
+{
+ "tag": "INLINE MAINTENANCE",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Crashed on your skates? Check these first",
+   "sub": "A five minute check with your skate tool"
+  },
+  {
+   "type": "point",
+   "title": "Check yourself before the skates",
+   "body": "Sharp pain, swelling that keeps building, numbness or pain after a few days means a doctor or physiotherapist. Any head knock needs a medical check the same day."
+  },
+  {
+   "type": "point",
+   "title": "A helmet gets one crash",
+   "body": "If your head touched anything, the foam has crushed and will not spring back. The shell can look flawless while the liner is finished."
+  },
+  {
+   "type": "diagram",
+   "title": "Sight along the skate for a bent axle",
+   "svg_index": 0,
+   "caption": "A wheel edge that breaks out of the stack points to a bent axle or a hit rail."
+  },
+  {
+   "type": "point",
+   "title": "Replace a bent axle, never straighten it",
+   "body": "Roll the suspect axle on a flat table. A straight axle rolls silently, a bent one taps or rocks. Keep a spare in your bag."
+  },
+  {
+   "type": "point",
+   "title": "Compare both frames on the boot",
+   "body": "Turn both skates over and compare the soles side by side. A frame rotated by the impact makes your skate steer on its own."
+  },
+  {
+   "type": "point",
+   "title": "Check the cores, not the flat spot",
+   "body": "A flat spot is a comfort problem. A hairline crack at the bearing seat, or a bearing now loose in its seat, means that wheel is finished."
+  },
+  {
+   "type": "cta",
+   "title": "The full seven step check, bearings to boot",
+   "body": "Link in bio"
+  }
+ ]
+}

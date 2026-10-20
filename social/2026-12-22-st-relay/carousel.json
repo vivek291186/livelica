@@ -1,0 +1,47 @@
+{
+ "tag": "SHORT TRACK RELAY",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Losing time at every relay exchange?",
+   "sub": "How the handover and push actually work"
+  },
+  {
+   "type": "point",
+   "title": "Get the receiver rolling first",
+   "body": "The receiver should already be on the racing line and building speed before contact. The push should top them up, not start them from zero."
+  },
+  {
+   "type": "point",
+   "title": "Arrive faster than the receiver",
+   "body": "The pusher needs more speed than the receiver at the moment of contact. Arrive at the same pace and there is nothing to hand over."
+  },
+  {
+   "type": "diagram",
+   "title": "The push in three steps",
+   "svg_index": 1,
+   "caption": "The pusher in blue approaches faster, drives low through the hips of the receiver in green, then peels off."
+  },
+  {
+   "type": "point",
+   "title": "Push low on the hips",
+   "body": "Flat, firm hands on the hips or lower back, never high on the shoulders. The receiver stays low and braced so the push turns into speed."
+  },
+  {
+   "type": "point",
+   "title": "Wait for clean air",
+   "body": "Exchanging into traffic forces a soft, cautious push. A calm straight with clean air ahead is worth waiting half a lap for."
+  },
+  {
+   "type": "point",
+   "title": "Plan the final change",
+   "body": "The finishing skater must complete the last two laps alone. Make your last exchange before that point and rehearse it in training."
+  },
+  {
+   "type": "cta",
+   "title": "Falls, rotation order, drills and safety kit",
+   "body": "Link in bio"
+  }
+ ]
+}

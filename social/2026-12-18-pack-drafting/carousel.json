@@ -1,0 +1,46 @@
+{
+ "tag": "INLINE RACING",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Why do you get dropped from the pack?",
+   "sub": "Where you skate matters as much as your legs"
+  },
+  {
+   "type": "point",
+   "title": "Why air is the enemy",
+   "body": "At racing speed the wind is the biggest force slowing you down. The skater in front works hardest for the same speed."
+  },
+  {
+   "type": "diagram",
+   "title": "Hide in the calm pocket",
+   "svg_index": 0,
+   "caption": "The lead skater pushes the air aside and leaves a calm pocket for the follower."
+  },
+  {
+   "type": "point",
+   "title": "Stagger, do not point straight in",
+   "body": "Sit slightly to one side of the skater ahead. If they check their speed, you have somewhere to go, and you can read the road past their hip."
+  },
+  {
+   "type": "point",
+   "title": "Control the gap with your body",
+   "body": "Rise a little out of your tuck to slow gently, or drop lower to close a gap. Hard braking wastes the energy you came to save."
+  },
+  {
+   "type": "point",
+   "title": "In a crosswind, shift downwind",
+   "body": "When the wind comes from the side, the shelter sits behind and beside the skater ahead, not straight behind."
+  },
+  {
+   "type": "quote",
+   "text": "The wind is the real opponent."
+  },
+  {
+   "type": "cta",
+   "title": "Moving up, pace lines and when to attack",
+   "body": "Link in bio"
+  }
+ ]
+}

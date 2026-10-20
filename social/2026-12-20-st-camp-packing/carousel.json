@@ -1,0 +1,47 @@
+{
+ "tag": "SHORT TRACK CAMP",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Packing for a short track camp?",
+   "sub": "Pack for ten sessions, not one race day"
+  },
+  {
+   "type": "point",
+   "title": "Your camp bag is not a race bag",
+   "body": "A camp asks your gear to turn around ten times in a week, not once in a day. So pack for the turnaround."
+  },
+  {
+   "type": "point",
+   "title": "Bring the skates you train on",
+   "body": "Camp is the worst week to break in new boots. A blister that annoys you in one session can end your whole camp."
+  },
+  {
+   "type": "point",
+   "title": "Pack your own blade care kit",
+   "body": "Ten sessions will dull an edge. Bring your jig, stones and a deburr stone, and learn to sharpen before camp, not during it."
+  },
+  {
+   "type": "point",
+   "title": "Glove tips wear through at camp",
+   "body": "Pack a full spare set of tips and superglue, and glue them in the evening so they cure overnight."
+  },
+  {
+   "type": "diagram",
+   "title": "Kit first, then food, then rest",
+   "svg_index": 0,
+   "caption": "Two sessions a day, and the three jobs for the gap."
+  },
+  {
+   "type": "point",
+   "title": "Ten minutes a night saves day four",
+   "body": "Open the boots and pull the insoles, wipe blades dry, hang wet kit and check every cup bolt. Keep EHS boots off radiators."
+  },
+  {
+   "type": "cta",
+   "title": "The full camp checklist you can copy",
+   "body": "Link in bio"
+  }
+ ]
+}
