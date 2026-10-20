@@ -1,0 +1,92 @@
+{
+  "title": "What to Check on Your Inline Speed Skates After a Crash",
+  "url": "https://www.livelica.com/blogs/inline-speed-skating/what-to-check-on-your-inline-speed-skates-after-a-crash",
+  "thumbnail_text": "Crashed? Check these before you skate again",
+  "article_html": "article.html",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "What to Check on Your Skates After a Crash",
+      "sub": "A five minute check with your skate tool and a good light",
+      "chapter": "Crashed? Start here",
+      "narration": "You just crashed on your inline speed skates. Here is the five minute check that tells you if they are safe to skate again. Most road crashes leave the skater shaken and the skates perfectly fine. But the damage that does happen likes to hide. You cannot feel it standing still. It shows up later, when you are back at speed and leaning into a corner. This check needs nothing but your skate tool and a good light. It catches the three failures that put people back on the ground. A bent axle. A frame that has shifted on the boot. And a cracked wheel core."
+    },
+    {
+      "type": "points",
+      "heading": "Run the check in this order",
+      "bullets": ["Yourself first, then the helmet", "Axles and frame rails", "Frame mounting bolts on both skates", "Wheel cores, then bearings", "Boot, cuff and laces"],
+      "chapter": "The order of the check",
+      "narration": "Order matters here, so keep to it. Start with yourself. The skates can wait a day. You cannot. Next, the helmet, if your head touched anything at all. Then sight along each skate to check the axles and frame rails. Then check every frame mounting bolt, on both skates. Then the wheels, looking at the cores rather than the flat spots. Then the bearings, by spin and by sound. Last of all, the boot, the cuff and the laces. Keep to that order and you only do the job once. If you clean your bearings before you notice a bent axle, you will just end up cleaning them twice."
+    },
+    {
+      "type": "points",
+      "heading": "Start with yourself, not the skates",
+      "bullets": ["Give a sore wrist, hip or knee a day", "Building swelling or numbness: see a doctor", "Any head knock: medical check the same day", "Do not stay alone or drive after a head knock"],
+      "chapter": "Check yourself first",
+      "narration": "This is general guidance, not medical advice. It is also the part skaters skip, because the adrenaline is still up. Clean road rash properly. A wrist that took the landing, a stiffening hip, a knee you cannot kneel on: give it a day before you decide it is nothing. Sharp pain, swelling that keeps building, numbness, pins and needles, or pain still there after a few days all mean a doctor or a physiotherapist, not another session. If you hit your head, or lost even a moment of awareness, get a medical check on the same day. A worsening headache, repeated vomiting, confusion, slurred speech, unusual drowsiness or weakness down one side means urgent care. For the first day, stay with somebody, and do not drive yourself anywhere."
+    },
+    {
+      "type": "points",
+      "heading": "The helmet is a one crash item",
+      "bullets": ["Head touched anything? The helmet is finished", "Crushed foam does not spring back", "Check for soft patches in the liner", "Check strap anchors and the dial"],
+      "chapter": "The helmet",
+      "narration": "If your head touched the road, a kerb, a barrier or another skater, your helmet has done its job. It is finished. The foam inside protects you by crushing, and crushed foam does not spring back. The shell can look flawless while the liner underneath has nothing left to give. Press gently around the liner. Look for soft patches, or a gap where the foam has pulled away from the shell. Check the strap anchors and the dial at the back. If any of that is in doubt, retire the helmet. And a helmet that simply fell off a bench, or stayed on while your hip hit the ground, is fine."
+    },
+    {
+      "type": "diagram",
+      "heading": "Sight along the skate for a bent axle",
+      "svg_index": 0,
+      "chapter": "Spotting a bent axle",
+      "narration": "Now the one that bites. An axle is thin and unsupported across its span. So it bends long before the frame rail does, often by a fraction of a millimetre, with no mark anywhere. Hold the skate at eye level and look along it from the front wheel back. On the left, a true set. The wheels nest into each other and read as one wheel, with only a sliver of the ones behind showing. On the right, one wheel's lower edge breaks out of the stack. That wheel is cambered. The axle or the frame rail has taken a hit. Then spin each wheel and watch its top edge. A bent axle makes the whole wheel wobble."
+    },
+    {
+      "type": "points",
+      "heading": "Replace a bent axle, never straighten it",
+      "bullets": ["Roll the axle on a flat table or glass", "Taps or rocks? It is bent", "Order a replacement and a spare", "Dent, wave or crack in a rail: frame is done"],
+      "chapter": "Axles and frame rails",
+      "narration": "Pull the suspect axle out and roll it on a flat table or a sheet of glass. A straight axle rolls silently and evenly. A bent one taps or rocks as it goes. Replace it. Do not straighten it, because a bent axle has already been asked to do something it was not built for. Axles are frame specific, so order from whoever made your frame, and buy a spare at the same time. While the wheels are out, run a finger along the inside of both rails and look at them under a light. Cosmetic scrapes are harmless. A dent in a rail wall, a wave along the rail, or a crack from an axle hole means the frame is done."
+    },
+    {
+      "type": "diagram",
+      "heading": "Check the frame has not moved on the boot",
+      "svg_index": 1,
+      "chapter": "Frame position on the boot",
+      "narration": "A sideways impact can rotate a frame on its mounting bolts without breaking anything. The bolts still feel tight. But your skate now steers on its own, and skaters often blame their technique for a week before they find it. Turn both skates upside down and look straight down at the soles, side by side. Compare one skate against the other, because most speed skaters run a deliberate offset. On the left, the frame still sits on its set line. On the right, it has swung across it. A thin pen line across the sole and frame edge makes this a two second check. If one has moved, loosen it, realign it and retighten. Do not nudge a half loose frame back by hand."
+    },
+    {
+      "type": "points",
+      "heading": "Wheels and bearings",
+      "bullets": ["A flat spot is a comfort problem", "Look for hairline cracks in the core", "Flick each wheel and listen", "Clean grit, dry, then re oil"],
+      "chapter": "Wheel cores and bearings",
+      "narration": "A slide leaves a flat spot. It is ugly and noisy, but almost always harmless. Move that wheel to a less loaded position and let it wear back in. The core is what matters. Look through the spokes at the hub, where they meet the bearing seat. A hairline crack, or a bearing that now sits loose in its seat, means that wheel is finished. Check both faces, because a crack often shows on one side only. Next, flick each wheel and compare your wheels against each other. A bearing that stops abruptly, rumbles, grinds or feels notchy has taken grit or an impact. Degrease, dry and re oil. If it got soaked in a puddle, do it the same evening. Still rough after a proper clean? Replace both bearings in that wheel."
+    },
+    {
+      "type": "points",
+      "heading": "Boot, cuff and the parts nobody checks",
+      "bullets": ["Look for cracks in carbon, not scrapes", "A new creak in the cuff is a warning", "Check laces, straps and heel plate bolts", "Fitness skates: check the brake and shell"],
+      "chapter": "Boots, laces and fitness skates",
+      "narration": "Carbon boots take slides well and point loads badly. Check the heel counter and the lower cuff for a crack in the carbon, not just a scrape in the finish. Flex the cuff with your hands and listen. A creak that was not there before is worth investigating. Then check the boring things. Frayed laces, straps ground thin on one edge, shifted insoles, and heel plate bolts loosened by the impact. On fitness or recreational skates, also check the heel brake bolt is tight, with pad left above the wear line. And look hard at the cuff hinge rivets and the lower shell beside the rear wheel, because plastic cracks where carbon scrapes."
+    },
+    {
+      "type": "diagram",
+      "heading": "Replace, fix, or do not skate yet",
+      "svg_index": 2,
+      "chapter": "Skate, fix or replace",
+      "narration": "Most crashes end with a clean bill, some oil and a new pair of laces. When something is marginal, use one simple rule. Structural parts get replaced. That means a cracked or dented frame rail, a cracked wheel core, a bent axle, a helmet that took any head impact, and cracked carbon or shell on the boot. Consumables get fixed. Gritty bearings, loose bolts, frayed laces, flat spotted wheels and scraped finishes. And anything you are unsure about keeps you off the skates until somebody has looked at it. That third box is the one skaters argue themselves out of."
+    },
+    {
+      "type": "points",
+      "heading": "The first session back",
+      "bullets": ["Pick somewhere smooth and boring", "Test the skates for twenty minutes", "A steady pull usually means the frame moved", "Lower your stance and rebuild over a few sessions"],
+      "chapter": "Your first session back",
+      "narration": "For your first session back, go somewhere smooth and boring. Treat the first twenty minutes as a test of the skates, not of you. Roll in a straight line. Feel for a wobble or a pull to one side. Do a few slow crossovers both ways, and listen for new noises. A skate that pulls steadily to one side is usually a frame that has moved, not nerves. Nerves are real too. After a bad fall, most skaters sit higher and push less for a week, and that makes another fall more likely. So lower your stance on purpose, pick a surface you trust, and build your pace back over two or three sessions."
+    },
+    {
+      "type": "end",
+      "heading": "Replace structural parts. Fix consumables. Check anything you doubt.",
+      "sub": "Full guide at livelica.com, link in the description",
+      "chapter": "The one idea to remember",
+      "narration": "If you remember one thing, make it this. The damage that matters after a crash hides in the helmet foam, the axles, the frame mounting and the wheel cores. Five minutes with your skate tool finds it before the road does. If something looks marginal, send LiveLica a photo along the line of the wheels and another of the hub. The full guide, with links to helmet, frame, wheel and bearing care, is on the LiveLica blog. The link is in the description."
+    }
+  ]
+}

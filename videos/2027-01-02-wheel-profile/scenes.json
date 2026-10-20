@@ -1,0 +1,85 @@
+{
+  "title": "Inline Speed Wheel Profile and Contact Patch: How Wheel Shape Changes Grip and Roll",
+  "url": "https://www.livelica.com/blogs/inline-speed-skating/inline-speed-wheel-profile-and-contact-patch-how-wheel-shape-changes-grip-and-roll",
+  "thumbnail_text": "Bullet or round? Wheel shape changes your speed",
+  "article_html": "article.html",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Wheel Profile and Contact Patch",
+      "sub": "How the shape of a speed wheel changes grip and roll",
+      "chapter": "Intro",
+      "narration": "Two inline speed wheels can share the same size and the same hardness, and still feel completely different under your feet. By the end of this guide you will know why, and how to pick the right wheel shape for where you skate. The answer is the profile, the shape of the riding surface seen end on. Profile decides how big your contact patch is. A bullet profile gives a small patch that rolls freely. A rounder profile gives a larger patch that grips more. Let's look at what that means, and how to use it when you choose your next set."
+    },
+    {
+      "type": "points",
+      "heading": "What wheel profile means",
+      "bullets": ["Slice the wheel and look at the cut face", "The urethane curves, it is not flat", "Bullet: sharp curve, narrow riding line", "Round: open curve, wider band of rubber"],
+      "chapter": "What profile means",
+      "narration": "Imagine slicing a wheel straight down the middle and looking at the cut face. The urethane does not come to a flat edge like a car tyre. It curves. How tight that curve is, that is the profile. A sharp, pointed curve is called a bullet profile. The wheel tapers to a narrow riding line, a bit like the nose of a bullet. A gentler, more open curve is a rounder profile. It spreads the rubber over a wider band. Speed wheels sit somewhere along that range, and each brand tunes the shape for a purpose."
+    },
+    {
+      "type": "diagram",
+      "heading": "Bullet and round, side by side",
+      "svg_index": 0,
+      "chapter": "Bullet vs round",
+      "narration": "Here are the two shapes next to each other. On the bullet wheel, only a narrow line of urethane touches the road. On the rounder wheel, the rubber meets the road over a much wider band. That single difference sets the whole character of the wheel. The narrow line rolls easily. The wide band holds on. Keep this picture in mind, because everything else in this guide follows from it."
+    },
+    {
+      "type": "points",
+      "heading": "The contact patch rules everything",
+      "bullets": ["The rubber pressed flat on the floor", "Often smaller than a fingernail", "Bigger patch: more grip, more drag", "Smaller patch: less grip, freer roll"],
+      "chapter": "The contact patch",
+      "narration": "The contact patch is the small area of urethane pressed flat against the floor at any moment. It is tiny, often smaller than a fingernail. Yet everything you feel through the skate passes through it. A larger patch grips harder, because more rubber is biting the surface. It also flexes more, and that flex turns your motion into heat, which slows you down a little. A smaller patch grips less, but it rolls with less resistance. On a clean, smooth surface it feels faster and freer. Profile is simply the tool a designer uses to set the size of that patch. Bullet shapes shrink it for roll. Round shapes grow it for grip. Neither one is better on its own. They are choices for different conditions."
+    },
+    {
+      "type": "diagram",
+      "heading": "The scale between grip and roll",
+      "svg_index": 1,
+      "chapter": "Grip against roll",
+      "narration": "Think of profile as a setting on a scale, with grip at one end and roll at the other. Every wheel is a compromise between the two, and profile is where that compromise gets dialled in. Slick floors and hard cornering push you toward the grip end. Clean, fast surfaces let you move toward the roll end. Your job is to find the point on this scale that suits your surface, your body and your races."
+    },
+    {
+      "type": "points",
+      "heading": "Surface and body weight",
+      "bullets": ["Slick or dusty floor: go rounder", "Grippy asphalt or banked track: go bullet", "Heavier skaters open a bigger patch", "Lighter skaters need more rubber for bite"],
+      "chapter": "Surface and body weight",
+      "narration": "On a slick indoor floor or a dusty outdoor track, you want more grip. You need the wheels to hold your line through the corner instead of washing out. That is where a rounder profile earns its place. On grippy, high quality asphalt, or a fast banked track, you may already have all the grip you need. A bullet profile lets you trade some of that spare grip for a lighter, faster roll. Your body weight matters too. A heavier skater presses the wheel harder and naturally opens a bigger contact patch. So a heavier skater can often run a sharper profile. A lighter skater may need the extra rubber of a rounder shape to find the same bite."
+    },
+    {
+      "type": "diagram",
+      "heading": "How wheels wear into a cone",
+      "svg_index": 2,
+      "chapter": "Profile and wear",
+      "narration": "A wheel does not keep the same profile for life. As you skate, the riding surface wears down. Most skaters lean and push more on one edge, so the wheel wears unevenly into a coned shape. A wheel that started as a clean bullet slowly turns lopsided, with more rubber on one side than the other. This diagram shows that change, and how rotation brings the shape back to even."
+    },
+    {
+      "type": "points",
+      "heading": "Keep the profile even",
+      "bullets": ["Rotate and flip wheels on a schedule", "Both edges then share the wear", "Coned wheels feel twitchy", "Firmer urethane holds its shape longer"],
+      "chapter": "Rotation",
+      "narration": "This is why rotation matters so much. Move and flip your wheels on a regular schedule, so both edges share the wear. That keeps the profile even, and lets you use the full thickness of the urethane before the shape is gone. A coned wheel grips differently on its two edges, and it can make your skating feel twitchy. So reading the profile as it wears tells you two things. When to rotate, and when a set is finished. One more point. Firmer urethane tends to hold its profile longer than a softer compound. That is a quiet advantage of a harder wheel for heavier or more powerful skaters."
+    },
+    {
+      "type": "points",
+      "heading": "Match the profile to your skating",
+      "bullets": ["Start with your surface and event", "Rounder for slick floors and tight circuits", "Bullet for smooth asphalt and banked tracks", "Then factor in your size and power"],
+      "chapter": "Choosing a profile",
+      "narration": "So how do you choose? Start with your surface and your event. If you mostly skate a slick indoor track, tight technical circuits, or gritty outdoor roads, holding the corner is the challenge. Lean toward a rounder profile and a grippier setup. If you race on smooth, fast asphalt or a well kept banked track, and you want free speed on the straights, a bullet profile rewards you. Then think about your size and power. Lighter and newer skaters usually benefit from the security of more grip. Heavier and stronger skaters can run sharper profiles, because they load the wheel enough to find grip anyway. Finally, remember the whole package. Profile works with diameter and hardness, and a stiff frame carries it all cleanly to the road."
+    },
+    {
+      "type": "points",
+      "heading": "Read a wheel before you buy",
+      "bullets": ["Look end on: pointed or round?", "Thumb test the urethane for firmness", "Think: surface, weight, how hard you push", "Is bullet always faster? No"],
+      "chapter": "Reading a wheel",
+      "narration": "You do not need a laboratory to judge a wheel. Look at it end on and note whether the shape is sharp and pointed, or open and round. Press your thumb into the riding surface to feel how firm it is. Firmer holds its shape longer. Softer bites more on slick floors. Then think about where you skate most, how much you weigh, and how hard you push. And is a bullet profile always faster? Not always. On a slick floor it can slide and cost you more time in the corners than it saves on the straights. The fastest wheel is the one that grips enough for your surface, and then rolls freely. Profile and hardness work together, so consider both rather than fixing on one number."
+    },
+    {
+      "type": "end",
+      "heading": "Match the shape to your surface, weight and push",
+      "sub": "Full guide at livelica.com, link in the description",
+      "chapter": "Summary",
+      "narration": "Here is the one idea to take away. Once you can read a profile at a glance, choosing race wheels stops being guesswork. Match the shape to your surface, your weight and your push. Keep the profile even with regular rotation. And most skaters keep one type of wheel across the frame, because mixing very different profiles makes the skate feel unpredictable. The full guide, with the comparison table and more answers, is on the LiveLica blog. The link is in the description."
+    }
+  ]
+}

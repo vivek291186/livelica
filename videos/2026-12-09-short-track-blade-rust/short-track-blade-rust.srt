@@ -1,0 +1,535 @@
+1
+00:00:00,000 --> 00:00:07,584
+In the next few minutes you will learn how to take rust off your short track blades, and how to stop it coming back.
+
+2
+00:00:07,584 --> 00:00:12,750
+You will also learn how to tell when a blade can be saved, and when it is done.
+
+3
+00:00:12,750 --> 00:00:16,281
+Almost every short track skater meets rust in the end.
+
+4
+00:00:16,281 --> 00:00:17,981
+You finish a hard session.
+
+5
+00:00:17,981 --> 00:00:19,942
+The blades go into a warm bag.
+
+6
+00:00:19,942 --> 00:00:25,239
+Two days later you find an orange bloom along the tube, creeping toward the edge.
+
+7
+00:00:25,239 --> 00:00:26,677
+Here is the good news.
+
+8
+00:00:26,677 --> 00:00:29,750
+A rusty blade is very often not a ruined blade.
+
+9
+00:00:29,750 --> 00:00:32,169
+Light surface rust comes off cleanly.
+
+10
+00:00:32,169 --> 00:00:34,066
+The edge can be brought back.
+
+11
+00:00:34,066 --> 00:00:38,054
+And the steel can be protected so this does not happen again.
+
+12
+00:00:38,754 --> 00:00:42,277
+Short track blades are made from high carbon steel.
+
+13
+00:00:42,277 --> 00:00:48,148
+It is ground very hard, so it holds a fine edge through a whole session of deep lean.
+
+14
+00:00:48,148 --> 00:00:51,049
+That hardness is what makes it vulnerable.
+
+15
+00:00:51,049 --> 00:00:55,400
+Unlike stainless cutlery, blade steel has very little chromium.
+
+16
+00:00:55,400 --> 00:00:59,130
+So it has almost no built in defence against moisture.
+
+17
+00:00:59,130 --> 00:01:00,788
+And ice is frozen water.
+
+18
+00:01:00,788 --> 00:01:07,211
+As you skate, friction warms the contact point and a thin film of water forms under the edge.
+
+19
+00:01:07,211 --> 00:01:10,319
+When you step off, that water is still there.
+
+20
+00:01:10,319 --> 00:01:12,599
+Wipe it away and nothing happens.
+
+21
+00:01:12,599 --> 00:01:18,608
+Leave it, or seal it inside a soft guard or a closed bag, and rust begins within hours.
+
+22
+00:01:18,608 --> 00:01:21,440
+Warm humid air speeds the whole thing up.
+
+23
+00:01:21,440 --> 00:01:25,031
+In humid rinks and homes, rust can appear overnight.
+
+24
+00:01:25,731 --> 00:01:30,080
+Before you touch a stone, work out which of two problems you have.
+
+25
+00:01:30,080 --> 00:01:31,924
+On the left is a clean edge.
+
+26
+00:01:31,924 --> 00:01:34,362
+Two crisp edges meet in a fine point.
+
+27
+00:01:34,362 --> 00:01:38,644
+If rust is only sitting on top of this steel, it is surface rust.
+
+28
+00:01:38,644 --> 00:01:43,981
+It looks alarming, but it is cosmetic, and it usually cleans off to bright metal.
+
+29
+00:01:43,981 --> 00:01:45,562
+On the right is pitting.
+
+30
+00:01:45,562 --> 00:01:51,096
+This is rust that was left long enough to dig into the steel and form small craters.
+
+31
+00:01:51,096 --> 00:01:54,653
+On the flat of the tube, pitting is ugly but harmless.
+
+32
+00:01:54,653 --> 00:01:56,959
+On the running edge, it is serious.
+
+33
+00:01:56,959 --> 00:02:02,625
+Each pit is a missing piece of your edge, and no amount of sharpening can put it back.
+
+34
+00:02:03,325 --> 00:02:06,074
+Here is a quick test you can do anywhere.
+
+35
+00:02:06,074 --> 00:02:09,763
+Hold the blade under a bright light and tilt it slowly.
+
+36
+00:02:09,763 --> 00:02:11,037
+Look at both edges.
+
+37
+00:02:11,037 --> 00:02:15,933
+Bright, continuous lines running the full length mean the edge is intact.
+
+38
+00:02:15,933 --> 00:02:18,950
+Dark, broken spots on the edge line are pits.
+
+39
+00:02:18,950 --> 00:02:23,578
+Now run a fingernail very gently across the flat, away from the edge.
+
+40
+00:02:23,578 --> 00:02:28,875
+If the orange lifts and leaves grey steel, that is surface rust you can remove.
+
+41
+00:02:28,875 --> 00:02:33,167
+If your nail catches in tiny rough craters, the steel is pitted.
+
+42
+00:02:33,167 --> 00:02:35,716
+Be honest with yourself at this stage.
+
+43
+00:02:35,716 --> 00:02:40,410
+It saves you hours of polishing a blade that actually needs replacing.
+
+44
+00:02:41,110 --> 00:02:43,919
+You do not need a workshop full of tools.
+
+45
+00:02:43,919 --> 00:02:47,756
+A short track rust kit is small, and it lasts for years.
+
+46
+00:02:47,756 --> 00:02:49,812
+First, a diamond deburr stone.
+
+47
+00:02:49,812 --> 00:02:53,991
+It breaks stubborn rust and knocks back any raised roughness.
+
+48
+00:02:53,991 --> 00:02:56,252
+Second, a fine combination stone.
+
+49
+00:02:56,252 --> 00:02:59,404
+It refines the flat and brings the shine back.
+
+50
+00:02:59,404 --> 00:03:03,104
+Third, a soft polishing triangle for the final finish.
+
+51
+00:03:03,104 --> 00:03:06,050
+It leaves a clean surface that sheds water.
+
+52
+00:03:06,050 --> 00:03:09,819
+Then add a drop of light machine oil and a clean cloth.
+
+53
+00:03:09,819 --> 00:03:11,326
+That is the whole set.
+
+54
+00:03:12,026 --> 00:03:14,892
+This is the order of work, in five steps.
+
+55
+00:03:14,892 --> 00:03:16,290
+One, dry and assess.
+
+56
+00:03:16,290 --> 00:03:17,828
+Two, the deburr stone.
+
+57
+00:03:17,828 --> 00:03:19,855
+Three, the combination stone.
+
+58
+00:03:19,855 --> 00:03:21,393
+Four, polish the flat.
+
+59
+00:03:21,393 --> 00:03:22,931
+Five, oil and protect.
+
+60
+00:03:22,931 --> 00:03:24,259
+The rule is simple.
+
+61
+00:03:24,259 --> 00:03:29,571
+Work from coarse to fine, and check the edge under light between each stage.
+
+62
+00:03:29,571 --> 00:03:32,717
+Then always finish by sealing the bare steel.
+
+63
+00:03:32,717 --> 00:03:35,163
+Before you start, one safety point.
+
+64
+00:03:35,163 --> 00:03:37,191
+A rusty blade is still sharp.
+
+65
+00:03:37,191 --> 00:03:43,831
+Rest the tube on a stable surface, keep the blade steady, and move the stone, not your fingers.
+
+66
+00:03:43,831 --> 00:03:47,326
+Keep your hands away from the edge the whole time.
+
+67
+00:03:48,026 --> 00:03:48,636
+Step one.
+
+68
+00:03:48,636 --> 00:03:55,278
+Wipe the whole blade with a clean dry cloth, and let it sit at room temperature for a few minutes.
+
+69
+00:03:55,278 --> 00:03:57,921
+Then run the light and fingernail test.
+
+70
+00:03:57,921 --> 00:04:02,462
+If the edge line is clean and only the flats are stained, carry on.
+
+71
+00:04:02,462 --> 00:04:07,884
+If the edge is pitted, stop here and skip to deciding whether the blade is done.
+
+72
+00:04:07,884 --> 00:04:08,494
+Step two.
+
+73
+00:04:08,494 --> 00:04:13,238
+Lay the diamond deburr stone flat against the rusted area of the tube.
+
+74
+00:04:13,238 --> 00:04:14,120
+Not the edge.
+
+75
+00:04:14,120 --> 00:04:18,660
+Work it in small, controlled strokes along the length of the blade.
+
+76
+00:04:18,660 --> 00:04:24,015
+The diamond surface bites the orange film quickly and lifts it to bright steel.
+
+77
+00:04:24,015 --> 00:04:27,674
+Keep the stone flat so you do not round anything over.
+
+78
+00:04:27,674 --> 00:04:31,538
+Use very light pressure and let the abrasive do the work.
+
+79
+00:04:31,538 --> 00:04:35,401
+Wipe the loosened rust away so you can see your progress.
+
+80
+00:04:36,101 --> 00:04:36,850
+Step three.
+
+81
+00:04:36,850 --> 00:04:42,094
+Once the heavy rust is gone, you will usually see a slightly dull grey patch.
+
+82
+00:04:42,094 --> 00:04:46,862
+Move to the combination stone, and work that area with the finer side.
+
+83
+00:04:46,862 --> 00:04:51,221
+This smooths the surface and blends it into the steel around it.
+
+84
+00:04:51,221 --> 00:04:56,465
+A little water on the stone carries the swarf away and keeps the finish even.
+
+85
+00:04:56,465 --> 00:04:57,146
+Step four.
+
+86
+00:04:57,146 --> 00:05:00,211
+Finish the flats with the polishing triangle.
+
+87
+00:05:00,211 --> 00:05:01,778
+This is not sharpening.
+
+88
+00:05:01,778 --> 00:05:05,728
+You are leaving a smooth, closed surface that sheds water.
+
+89
+00:05:05,728 --> 00:05:09,747
+A polished flat rusts far more slowly than a scratched one.
+
+90
+00:05:09,747 --> 00:05:11,790
+A few light passes are plenty.
+
+91
+00:05:11,790 --> 00:05:12,471
+Step five.
+
+92
+00:05:12,471 --> 00:05:16,013
+Bare steel starts to oxidise the moment it is clean.
+
+93
+00:05:16,013 --> 00:05:23,845
+So put a single drop of light machine oil on your cloth, and wipe a thin film over the whole blade, edges included.
+
+94
+00:05:23,845 --> 00:05:26,229
+It does not affect your next skate.
+
+95
+00:05:26,229 --> 00:05:29,498
+Just wipe the edge before you step onto the ice.
+
+96
+00:05:30,198 --> 00:05:33,769
+Sometimes honesty is the kindest thing for your skating.
+
+97
+00:05:33,769 --> 00:05:37,532
+If the running edge is pitted, no stone can put steel back.
+
+98
+00:05:37,532 --> 00:05:43,654
+The same goes for a pit right where you load the corner, or a section of edge that has crumbled.
+
+99
+00:05:43,654 --> 00:05:46,013
+Skating on a pitted edge feels vague.
+
+100
+00:05:46,013 --> 00:05:50,987
+It skips under load, and it will never hold a corner the way fresh steel does.
+
+101
+00:05:50,987 --> 00:05:55,515
+At that point the blade has done its job, and it is time for a new set.
+
+102
+00:05:55,515 --> 00:05:59,086
+But do not throw a good blade away for the wrong reason.
+
+103
+00:05:59,086 --> 00:06:03,550
+Pitting on the flats alone, well away from the edge, is only cosmetic.
+
+104
+00:06:03,550 --> 00:06:05,973
+You can leave it, or clean it lightly.
+
+105
+00:06:06,673 --> 00:06:08,463
+Removing rust is a repair.
+
+106
+00:06:08,463 --> 00:06:11,562
+The real win is never needing to do it again.
+
+107
+00:06:11,562 --> 00:06:14,936
+On the left is the biggest cause of rusty blades.
+
+108
+00:06:14,936 --> 00:06:19,068
+Wet steel goes into a closed bag, often inside a soft guard.
+
+109
+00:06:19,068 --> 00:06:23,407
+The trapped water sits on the steel, and rust blooms overnight.
+
+110
+00:06:23,407 --> 00:06:28,503
+On the right, the same blade was dried first, then put in a fabric soaker.
+
+111
+00:06:28,503 --> 00:06:34,218
+The soaker wicks the last of the moisture away, and the steel stays dry and bright.
+
+112
+00:06:34,218 --> 00:06:35,664
+So the order matters.
+
+113
+00:06:35,664 --> 00:06:36,353
+Dry first.
+
+114
+00:06:36,353 --> 00:06:39,108
+Then choose the right cover for the job.
+
+115
+00:06:39,807 --> 00:06:43,171
+Here is the habit, and it takes about two minutes.
+
+116
+00:06:43,171 --> 00:06:48,351
+As soon as you leave the ice, wipe every drop off the blade with a dry cloth.
+
+117
+00:06:48,351 --> 00:06:50,840
+Get into the corners of the tube too.
+
+118
+00:06:50,840 --> 00:06:57,096
+Use a hard guard only for walking around the rink, never for storage, because it traps water.
+
+119
+00:06:57,096 --> 00:07:00,392
+For the bag, slide on an absorbent fabric soaker.
+
+120
+00:07:00,392 --> 00:07:04,900
+At home, take the soaker off and let the blades breathe in dry air.
+
+121
+00:07:04,900 --> 00:07:08,330
+Before a longer break, wipe on a light film of oil.
+
+122
+00:07:08,330 --> 00:07:09,945
+And a few quick answers.
+
+123
+00:07:09,945 --> 00:07:16,201
+Skip sandpaper and steel wool, because they scratch and leave grit that can cause fresh rust.
+
+124
+00:07:16,201 --> 00:07:19,834
+Work on the flats and your sharpening stays as it was.
+
+125
+00:07:19,834 --> 00:07:20,775
+And act early.
+
+126
+00:07:20,775 --> 00:07:26,426
+Fresh surface rust wipes away in minutes, but rust left for weeks can start pitting.
+
+127
+00:07:27,126 --> 00:07:29,177
+Rust is not the end of a blade.
+
+128
+00:07:29,177 --> 00:07:32,418
+It is a warning that your drying routine slipped.
+
+129
+00:07:32,418 --> 00:07:34,336
+Deal with surface rust early.
+
+130
+00:07:34,336 --> 00:07:36,717
+Be honest about pitting on the edge.
+
+131
+00:07:36,717 --> 00:07:42,471
+And build the two minute habit of a dry cloth, the right cover and a light film of oil.
+
+132
+00:07:42,471 --> 00:07:48,557
+Do that, and a good set of short track blades will give you years of clean, confident edges.
+
+133
+00:07:48,557 --> 00:07:52,988
+The full guide, with every step in detail, is on the LiveLica blog.
+
+134
+00:07:52,988 --> 00:07:55,766
+You will find the link in the description.

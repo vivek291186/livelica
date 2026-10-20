@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-03",
+ "tag": "SHORT TRACK BOOTS",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Stop heel lift with better lacing",
+   "sub": "A simple routine for a locked heel"
+  },
+  {
+   "type": "steps",
+   "title": "Lace up in five steps",
+   "items": [
+    "Slide your heel deep into the pocket",
+    "Lace the forefoot lightly over the toes",
+    "Pull the instep firm to pin the foot",
+    "Build a heel lock at the top two rows",
+    "Bend into position and check the heel holds"
+   ]
+  },
+  {
+   "type": "point",
+   "title": "The instep is where the hold happens",
+   "body": "Firm tension across the instep pins the top of your foot down and stops your heel floating up when you push."
+  },
+  {
+   "type": "point",
+   "title": "How to tie a heel lock",
+   "body": "At the top two rows, run each lace straight up on its own side to make a loop. Cross each end through the opposite loop, then pull down and out."
+  },
+  {
+   "type": "diagram",
+   "title": "How tight is actually right",
+   "svg_index": 2,
+   "caption": "Aim for a seated heel and a relaxed forefoot, not a boot cranked tight everywhere."
+  },
+  {
+   "type": "point",
+   "title": "Numb toes mean a tight forefoot",
+   "body": "Ease off the lowest zone and pull your sock smooth. If numbness keeps coming back, or brings pain or swelling, see a physiotherapist or doctor."
+  },
+  {
+   "type": "cta",
+   "title": "The full guide to zones and the heel lock",
+   "body": "Link in bio"
+  }
+ ]
+}

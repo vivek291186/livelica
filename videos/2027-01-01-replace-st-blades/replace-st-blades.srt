@@ -1,0 +1,391 @@
+1
+00:00:00,000 --> 00:00:06,834
+By the end of this guide, you will know whether your short track blade needs a sharpen or needs replacing.
+
+2
+00:00:06,834 --> 00:00:12,702
+You will also learn how to measure the steel you have left, so the answer is never a guess.
+
+3
+00:00:12,702 --> 00:00:16,893
+Every skater asks this question in the boot room sooner or later.
+
+4
+00:00:16,893 --> 00:00:17,602
+It matters.
+
+5
+00:00:17,602 --> 00:00:21,342
+A fresh sharpen on a healthy blade brings it back to life.
+
+6
+00:00:21,342 --> 00:00:26,500
+But chasing a good edge on a blade that has run out of steel is a losing battle.
+
+7
+00:00:26,500 --> 00:00:34,689
+Knowing the difference saves you money, keeps your setup consistent, and stops you racing on an edge that has quietly gone off.
+
+8
+00:00:35,389 --> 00:00:38,193
+A short track blade does two jobs at once.
+
+9
+00:00:38,193 --> 00:00:42,601
+It has to grip the ice hard enough to hold a deep corner at speed.
+
+10
+00:00:42,601 --> 00:00:45,606
+And it has to glide cleanly on the straights.
+
+11
+00:00:45,606 --> 00:00:51,816
+Both jobs happen at the very edge of the steel, where the flat ground bottom meets each side.
+
+12
+00:00:51,816 --> 00:00:55,555
+Every corner, every push and every stop works that edge.
+
+13
+00:00:55,555 --> 00:01:00,297
+Every sharpen removes a thin layer of steel to bring a clean edge back.
+
+14
+00:01:00,297 --> 00:01:02,567
+So a blade does not fail suddenly.
+
+15
+00:01:02,567 --> 00:01:03,168
+It fades.
+
+16
+00:01:03,168 --> 00:01:08,176
+Each time you sharpen, the running steel sits a fraction lower than before.
+
+17
+00:01:08,176 --> 00:01:12,517
+Reading where your blade sits on that journey is the whole skill.
+
+18
+00:01:13,217 --> 00:01:17,045
+People talk about a worn out blade as if one thing wears.
+
+19
+00:01:17,045 --> 00:01:21,276
+Really, two separate things run down, at very different speeds.
+
+20
+00:01:21,276 --> 00:01:23,022
+The first is edge quality.
+
+21
+00:01:23,022 --> 00:01:26,582
+This is the sharpness and trueness of your two edges.
+
+22
+00:01:26,582 --> 00:01:31,418
+It fades every time you skate, and it comes back every time you sharpen.
+
+23
+00:01:31,418 --> 00:01:36,858
+You lose it over a session or two of hard skating, and you restore it on the jig.
+
+24
+00:01:36,858 --> 00:01:38,671
+The second is steel height.
+
+25
+00:01:38,671 --> 00:01:42,096
+This is how much running steel sits below the tube.
+
+26
+00:01:42,096 --> 00:01:43,641
+It only ever goes down.
+
+27
+00:01:43,641 --> 00:01:47,402
+Every sharpen takes a little, and you never get it back.
+
+28
+00:01:47,402 --> 00:01:52,103
+Steel height is the one that finally decides when a blade is finished.
+
+29
+00:01:52,804 --> 00:01:55,439
+This diagram shows a blade from the side.
+
+30
+00:01:55,439 --> 00:01:57,303
+At the top is the blade tube.
+
+31
+00:01:57,303 --> 00:02:00,646
+Below it is the running steel when the blade is new.
+
+32
+00:02:00,646 --> 00:02:03,796
+After a year of sharpening, the steel sits lower.
+
+33
+00:02:03,796 --> 00:02:10,610
+Further down is the low point, where there is no longer enough steel to keep the rocker and edge you need.
+
+34
+00:02:10,610 --> 00:02:14,082
+The green bar is the steel you have left to work with.
+
+35
+00:02:14,082 --> 00:02:21,989
+Because steel height only ever goes down, the real life of your blade is the distance between new steel and that low point.
+
+36
+00:02:22,689 --> 00:02:28,391
+The steel your blade is made from changes how long it lasts between sharpenings.
+
+37
+00:02:28,391 --> 00:02:33,239
+The StayBent JaeBee shows this well, because it comes in two steels.
+
+38
+00:02:33,239 --> 00:02:34,878
+Bimetal runs at 62 HRC.
+
+39
+00:02:34,878 --> 00:02:39,726
+It is a slightly softer steel that is easy to sharpen and forgiving.
+
+40
+00:02:39,726 --> 00:02:48,066
+It comes up to a keen edge quickly, but gives that sharpness back a little sooner, so you sharpen a touch more often.
+
+41
+00:02:48,066 --> 00:02:49,705
+Full PM runs at 64 HRC.
+
+42
+00:02:49,705 --> 00:02:54,339
+It is a harder powder metallurgy steel that holds an edge longer.
+
+43
+00:02:54,339 --> 00:02:56,762
+Neither is better in the abstract.
+
+44
+00:02:56,762 --> 00:03:00,184
+A light trainer may enjoy the forgiving bimetal.
+
+45
+00:03:00,184 --> 00:03:03,891
+A skater training most days may lean toward full PM.
+
+46
+00:03:03,891 --> 00:03:11,090
+Harder steel means fewer grinds per season, which quietly extends the time before the steel runs low.
+
+47
+00:03:11,790 --> 00:03:17,672
+The most reliable way to know how much life is left is to stop guessing and start measuring.
+
+48
+00:03:17,672 --> 00:03:24,322
+Blades are not sold with a universal wear line, so the best reference is your own blade when it was new.
+
+49
+00:03:24,322 --> 00:03:30,076
+When a set is new, measure the running steel height below the tube at the same few points.
+
+50
+00:03:30,076 --> 00:03:33,464
+For example, near the front, the middle and the back.
+
+51
+00:03:33,464 --> 00:03:35,574
+A vernier caliper does this well.
+
+52
+00:03:35,574 --> 00:03:39,986
+Write the numbers down with the date, the steel and the blade length.
+
+53
+00:03:39,986 --> 00:03:43,566
+Measure again every few sharpenings, at the same points.
+
+54
+00:03:43,566 --> 00:03:49,704
+Compare left and right each time, because a pair that wears unevenly will feel unbalanced first.
+
+55
+00:03:49,704 --> 00:03:53,604
+After a couple of months, you will see your own rate of wear.
+
+56
+00:03:53,604 --> 00:03:54,308
+No caliper?
+
+57
+00:03:54,308 --> 00:03:58,335
+Hold your blade next to a new one of the same model and length.
+
+58
+00:03:59,036 --> 00:04:03,084
+Most of the time, a blade that feels off just needs a sharpen.
+
+59
+00:04:03,084 --> 00:04:07,002
+The signs are about grip and glide, not the amount of steel.
+
+60
+00:04:07,002 --> 00:04:11,181
+Your edges feel slippy in the corner, and you cannot set a hold.
+
+61
+00:04:11,181 --> 00:04:14,120
+The blade chatters or skips when you load it.
+
+62
+00:04:14,120 --> 00:04:20,127
+Or you look at the edge under a light and see a bright line reflecting back from the corner.
+
+63
+00:04:20,127 --> 00:04:22,804
+That means the edge has rolled or dulled.
+
+64
+00:04:22,804 --> 00:04:27,637
+Set the blade in a short track jig so the rocker and bend stay consistent.
+
+65
+00:04:27,637 --> 00:04:31,881
+Sharpen back to a true edge, then take off the burr with a stone.
+
+66
+00:04:31,881 --> 00:04:35,538
+Before you blame the blade, rule out the sharpen itself.
+
+67
+00:04:35,538 --> 00:04:42,329
+A leftover burr, a blade set crooked in the jig, or a worn stone can all make a healthy blade feel dead.
+
+68
+00:04:43,029 --> 00:04:47,117
+Replacement is a steel height decision, not an edge decision.
+
+69
+00:04:47,117 --> 00:04:52,077
+On the left is a healthy blade, with tall steel and a smooth, even rocker.
+
+70
+00:04:52,077 --> 00:04:54,289
+On the right is a finished blade.
+
+71
+00:04:54,289 --> 00:04:57,506
+The steel runs low and the rocker has gone flat.
+
+72
+00:04:57,506 --> 00:05:01,662
+Its edge will not hold, even straight after a careful sharpen.
+
+73
+00:05:01,662 --> 00:05:11,381
+Other honest signs include a rocker that has gone uneven, a deep nick or a bend you cannot correct, and rust that has pitted deep into the steel.
+
+74
+00:05:11,381 --> 00:05:16,609
+When the problem survives a good sharpen, the blade is telling you it is done.
+
+75
+00:05:17,309 --> 00:05:21,593
+You cannot add steel back, but you can slow how fast you use it.
+
+76
+00:05:21,593 --> 00:05:28,421
+The biggest lever is sharpening only when you need to, and taking as little steel as the job requires.
+
+77
+00:05:28,421 --> 00:05:32,772
+A light, skilled sharpen removes far less than an aggressive one.
+
+78
+00:05:32,772 --> 00:05:39,399
+A steady jig helps, because you are not grinding away extra steel to fix an angle you wandered off.
+
+79
+00:05:39,399 --> 00:05:42,478
+Next is rust, the silent killer of blade life.
+
+80
+00:05:42,478 --> 00:05:45,625
+A pit at the edge forces you to sharpen deeper.
+
+81
+00:05:45,625 --> 00:05:52,386
+Wipe your blades after every session, dry them fully, and store them in soakers or breathable covers.
+
+82
+00:05:52,386 --> 00:05:54,929
+Finally, protect the edge off the ice.
+
+83
+00:05:54,929 --> 00:06:01,958
+Walk only on hard guards, never on concrete or tiles, and keep blades from knocking together in your bag.
+
+84
+00:06:02,658 --> 00:06:10,095
+When a set finally runs out, think about what you want from the next blade, rather than simply repeating what you had.
+
+85
+00:06:10,095 --> 00:06:12,932
+Match the length to your boot and your style.
+
+86
+00:06:12,932 --> 00:06:15,642
+Shorter blades feel quicker and more agile.
+
+87
+00:06:15,642 --> 00:06:19,991
+Longer blades track straighter and carry more speed on the straights.
+
+88
+00:06:19,991 --> 00:06:24,718
+If a set served you well, replacing like for like keeps your feel familiar.
+
+89
+00:06:24,718 --> 00:06:30,453
+If your training load has changed, this is the moment to move to a different flex or steel.
+
+90
+00:06:30,453 --> 00:06:33,478
+Try not to switch just before a big competition.
+
+91
+00:06:33,478 --> 00:06:39,781
+New blades need to be mounted, aligned and skated in, so change over several weeks before the event.
+
+92
+00:06:39,781 --> 00:06:45,580
+And keep your pair matched, because a new blade and a worn one can feel different underfoot.
+
+93
+00:06:46,280 --> 00:06:48,537
+Here is the one idea to remember.
+
+94
+00:06:48,537 --> 00:06:51,204
+Edge problems are fixed with a sharpen.
+
+95
+00:06:51,204 --> 00:06:57,975
+Low steel, a flat rocker, or a problem that survives a careful sharpen means it is time to replace.
+
+96
+00:06:57,975 --> 00:07:03,857
+Keep a height log, and you will see the change coming long before it costs you a race.
+
+97
+00:07:03,857 --> 00:07:09,602
+The full guide, with more detail on steel and blade choice, is on the LiveLica blog.
+
+98
+00:07:09,602 --> 00:07:11,722
+The link is in the description.

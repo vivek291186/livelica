@@ -1,0 +1,85 @@
+{
+  "title": "When to Replace Your Short Track Blades: Reading Wear, Low Points and Steel Left",
+  "url": "https://www.livelica.com/blogs/short-track/when-to-replace-your-short-track-blades-reading-wear-low-points-and-steel-left",
+  "thumbnail_text": "Sharpen or replace your short track blades?",
+  "article_html": "article.html",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "When to Replace Your Short Track Blades",
+      "sub": "Sharpen or replace: how to read the steel you have left",
+      "chapter": "Sharpen or replace?",
+      "narration": "By the end of this guide, you will know whether your short track blade needs a sharpen or needs replacing. You will also learn how to measure the steel you have left, so the answer is never a guess. Every skater asks this question in the boot room sooner or later. It matters. A fresh sharpen on a healthy blade brings it back to life. But chasing a good edge on a blade that has run out of steel is a losing battle. Knowing the difference saves you money, keeps your setup consistent, and stops you racing on an edge that has quietly gone off."
+    },
+    {
+      "type": "points",
+      "heading": "Why blades wear out at all",
+      "bullets": ["Grip in the corners, glide on the straights", "Both jobs happen at the edge", "Every sharpen removes a thin layer", "A blade fades, it does not fail"],
+      "chapter": "Why blades wear out",
+      "narration": "A short track blade does two jobs at once. It has to grip the ice hard enough to hold a deep corner at speed. And it has to glide cleanly on the straights. Both jobs happen at the very edge of the steel, where the flat ground bottom meets each side. Every corner, every push and every stop works that edge. Every sharpen removes a thin layer of steel to bring a clean edge back. So a blade does not fail suddenly. It fades. Each time you sharpen, the running steel sits a fraction lower than before. Reading where your blade sits on that journey is the whole skill."
+    },
+    {
+      "type": "points",
+      "heading": "The two things that run out",
+      "bullets": ["Edge quality: the short cycle", "Lost in a session or two", "Steel height: the long cycle", "Only ever goes down"],
+      "chapter": "Edge quality and steel height",
+      "narration": "People talk about a worn out blade as if one thing wears. Really, two separate things run down, at very different speeds. The first is edge quality. This is the sharpness and trueness of your two edges. It fades every time you skate, and it comes back every time you sharpen. You lose it over a session or two of hard skating, and you restore it on the jig. The second is steel height. This is how much running steel sits below the tube. It only ever goes down. Every sharpen takes a little, and you never get it back. Steel height is the one that finally decides when a blade is finished."
+    },
+    {
+      "type": "diagram",
+      "heading": "How steel height drops over a blade's life",
+      "svg_index": 0,
+      "chapter": "Steel height over time",
+      "narration": "This diagram shows a blade from the side. At the top is the blade tube. Below it is the running steel when the blade is new. After a year of sharpening, the steel sits lower. Further down is the low point, where there is no longer enough steel to keep the rocker and edge you need. The green bar is the steel you have left to work with. Because steel height only ever goes down, the real life of your blade is the distance between new steel and that low point."
+    },
+    {
+      "type": "diagram",
+      "heading": "How steel choice changes the timeline",
+      "svg_index": 1,
+      "chapter": "Bimetal vs full PM steel",
+      "narration": "The steel your blade is made from changes how long it lasts between sharpenings. The StayBent JaeBee shows this well, because it comes in two steels. Bimetal runs at 62 HRC. It is a slightly softer steel that is easy to sharpen and forgiving. It comes up to a keen edge quickly, but gives that sharpness back a little sooner, so you sharpen a touch more often. Full PM runs at 64 HRC. It is a harder powder metallurgy steel that holds an edge longer. Neither is better in the abstract. A light trainer may enjoy the forgiving bimetal. A skater training most days may lean toward full PM. Harder steel means fewer grinds per season, which quietly extends the time before the steel runs low."
+    },
+    {
+      "type": "points",
+      "heading": "Track your steel with a height log",
+      "bullets": ["Measure front, middle and back when new", "Use a vernier caliper", "Write down date, steel and length", "Measure again every few sharpenings", "Compare left and right each time"],
+      "chapter": "Keep a steel height log",
+      "narration": "The most reliable way to know how much life is left is to stop guessing and start measuring. Blades are not sold with a universal wear line, so the best reference is your own blade when it was new. When a set is new, measure the running steel height below the tube at the same few points. For example, near the front, the middle and the back. A vernier caliper does this well. Write the numbers down with the date, the steel and the blade length. Measure again every few sharpenings, at the same points. Compare left and right each time, because a pair that wears unevenly will feel unbalanced first. After a couple of months, you will see your own rate of wear. No caliper? Hold your blade next to a new one of the same model and length."
+    },
+    {
+      "type": "points",
+      "heading": "Time to sharpen, not replace",
+      "bullets": ["Edges feel slippy in the corner", "Blade chatters or skips under load", "Bright line shining from the edge", "Plenty of steel still left"],
+      "chapter": "Signs you need a sharpen",
+      "narration": "Most of the time, a blade that feels off just needs a sharpen. The signs are about grip and glide, not the amount of steel. Your edges feel slippy in the corner, and you cannot set a hold. The blade chatters or skips when you load it. Or you look at the edge under a light and see a bright line reflecting back from the corner. That means the edge has rolled or dulled. Set the blade in a short track jig so the rocker and bend stay consistent. Sharpen back to a true edge, then take off the burr with a stone. Before you blame the blade, rule out the sharpen itself. A leftover burr, a blade set crooked in the jig, or a worn stone can all make a healthy blade feel dead."
+    },
+    {
+      "type": "diagram",
+      "heading": "Healthy versus finished",
+      "svg_index": 2,
+      "chapter": "Signs it is time to replace",
+      "narration": "Replacement is a steel height decision, not an edge decision. On the left is a healthy blade, with tall steel and a smooth, even rocker. On the right is a finished blade. The steel runs low and the rocker has gone flat. Its edge will not hold, even straight after a careful sharpen. Other honest signs include a rocker that has gone uneven, a deep nick or a bend you cannot correct, and rust that has pitted deep into the steel. When the problem survives a good sharpen, the blade is telling you it is done."
+    },
+    {
+      "type": "points",
+      "heading": "Make your blades last longer",
+      "bullets": ["Sharpen only when you need to", "Take as little steel as possible", "Wipe, dry and store in soakers", "Walk only on hard guards"],
+      "chapter": "Make blades last longer",
+      "narration": "You cannot add steel back, but you can slow how fast you use it. The biggest lever is sharpening only when you need to, and taking as little steel as the job requires. A light, skilled sharpen removes far less than an aggressive one. A steady jig helps, because you are not grinding away extra steel to fix an angle you wandered off. Next is rust, the silent killer of blade life. A pit at the edge forces you to sharpen deeper. Wipe your blades after every session, dry them fully, and store them in soakers or breathable covers. Finally, protect the edge off the ice. Walk only on hard guards, never on concrete or tiles, and keep blades from knocking together in your bag."
+    },
+    {
+      "type": "points",
+      "heading": "Choosing your next set",
+      "bullets": ["Shorter blades feel quicker and agile", "Longer blades track straighter", "Like for like keeps a familiar feel", "Change weeks before a big event", "Keep your pair matched"],
+      "chapter": "Choosing your next blades",
+      "narration": "When a set finally runs out, think about what you want from the next blade, rather than simply repeating what you had. Match the length to your boot and your style. Shorter blades feel quicker and more agile. Longer blades track straighter and carry more speed on the straights. If a set served you well, replacing like for like keeps your feel familiar. If your training load has changed, this is the moment to move to a different flex or steel. Try not to switch just before a big competition. New blades need to be mounted, aligned and skated in, so change over several weeks before the event. And keep your pair matched, because a new blade and a worn one can feel different underfoot."
+    },
+    {
+      "type": "end",
+      "heading": "Sharpen for the edge, replace for the steel",
+      "sub": "Full guide at livelica.com, link in the description",
+      "chapter": "The one thing to remember",
+      "narration": "Here is the one idea to remember. Edge problems are fixed with a sharpen. Low steel, a flat rocker, or a problem that survives a careful sharpen means it is time to replace. Keep a height log, and you will see the change coming long before it costs you a race. The full guide, with more detail on steel and blade choice, is on the LiveLica blog. The link is in the description."
+    }
+  ]
+}

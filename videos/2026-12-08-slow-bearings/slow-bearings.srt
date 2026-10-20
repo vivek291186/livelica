@@ -1,0 +1,387 @@
+1
+00:00:00,000 --> 00:00:05,712
+If your skates feel slow, this guide shows you how to find out why, and how to fix it.
+
+2
+00:00:05,712 --> 00:00:14,679
+You will learn a one minute spin test, the six usual causes of drag, and when a clean, a drop of oil or a new set is the honest answer.
+
+3
+00:00:14,679 --> 00:00:19,063
+You push off, take a few strides, and the skate just will not run.
+
+4
+00:00:19,063 --> 00:00:22,850
+Maybe you hear a dry rattle with every turn of the wheel.
+
+5
+00:00:22,850 --> 00:00:25,905
+Almost every skater blames the bearings first.
+
+6
+00:00:25,905 --> 00:00:27,499
+Sometimes that is right.
+
+7
+00:00:27,499 --> 00:00:33,345
+Very often, though, the bearings are fine and something around them is the real problem.
+
+8
+00:00:34,045 --> 00:00:36,517
+A healthy bearing does almost nothing.
+
+9
+00:00:36,517 --> 00:00:42,893
+It lets the wheel spin around a fixed axle with as little friction as the steel and the oil allow.
+
+10
+00:00:42,893 --> 00:00:46,536
+When a skate slows down, friction has gone up somewhere.
+
+11
+00:00:46,536 --> 00:00:48,228
+Your job is to find where.
+
+12
+00:00:48,228 --> 00:00:54,669
+The common mistake is to buy new bearings before checking whether the bearings were ever the issue.
+
+13
+00:00:54,669 --> 00:00:58,572
+A wheel rubbing the frame will not be fixed by new bearings.
+
+14
+00:00:58,572 --> 00:01:02,996
+Neither will an axle done up so tight it crushes the whole assembly.
+
+15
+00:01:02,996 --> 00:01:04,818
+So diagnose first, then fix.
+
+16
+00:01:05,518 --> 00:01:10,249
+The quickest way to narrow things down takes about a minute per wheel.
+
+17
+00:01:10,249 --> 00:01:11,601
+Flip the skate over.
+
+18
+00:01:11,601 --> 00:01:14,575
+Give each wheel a firm flick with your hand.
+
+19
+00:01:14,575 --> 00:01:16,062
+Then watch and listen.
+
+20
+00:01:16,062 --> 00:01:21,267
+A good wheel spins smoothly for several seconds and coasts quietly to a stop.
+
+21
+00:01:21,267 --> 00:01:25,998
+If it stops almost at once, think dirt, a dry bearing or a tight axle.
+
+22
+00:01:25,998 --> 00:01:29,851
+If it grinds or rattles, think grit inside or worn balls.
+
+23
+00:01:29,851 --> 00:01:33,636
+If it wobbles or scrapes, the wheel or frame is rubbing.
+
+24
+00:01:33,636 --> 00:01:36,745
+Fix the cause, then test the same wheel again.
+
+25
+00:01:36,745 --> 00:01:41,814
+And test every wheel on both skates, because one bad wheel is easy to miss.
+
+26
+00:01:42,514 --> 00:01:48,441
+Here is a short list for when you are trackside with a slow skate and only a few minutes.
+
+27
+00:01:48,441 --> 00:01:55,300
+A wheel that stops almost at once with no noise usually has an over tightened axle or a missing spacer.
+
+28
+00:01:55,300 --> 00:01:58,097
+Check those before you touch the bearings.
+
+29
+00:01:58,097 --> 00:02:00,828
+A dry hiss or grinding means grit inside.
+
+30
+00:02:00,828 --> 00:02:04,491
+Clean it, dry it fully, then add one drop of skate oil.
+
+31
+00:02:04,491 --> 00:02:09,485
+If it went slow right after oiling, you used too much oil or the wrong oil.
+
+32
+00:02:09,485 --> 00:02:13,148
+A rough, gritty feel after a wet session is early rust.
+
+33
+00:02:13,148 --> 00:02:18,143
+A scuffing sound on one wheel means it is touching the frame or badly worn.
+
+34
+00:02:18,143 --> 00:02:23,537
+And a bearing that feels notchy when turned slowly, even when clean, is worn out.
+
+35
+00:02:24,237 --> 00:02:27,435
+Dirt is the most common cause by a wide margin.
+
+36
+00:02:27,435 --> 00:02:32,265
+Skating outdoors pulls fine dust, sand and road grime past the shields.
+
+37
+00:02:32,265 --> 00:02:35,871
+There it mixes with the oil to form a grinding paste.
+
+38
+00:02:35,871 --> 00:02:39,749
+On the left, the balls roll freely on a thin film of oil.
+
+39
+00:02:39,749 --> 00:02:43,560
+On the right, grit sits between the balls and the races.
+
+40
+00:02:43,560 --> 00:02:47,914
+The bearing still turns, but every ball is rolling through grit.
+
+41
+00:02:47,914 --> 00:02:51,180
+That feels like drag and sounds like a dry hiss.
+
+42
+00:02:51,180 --> 00:02:56,351
+Indoor skaters are not safe either, since fine floor dust gets in over time.
+
+43
+00:02:56,351 --> 00:03:02,678
+In India, dry season dust and the grime left after monsoon puddles are the two big offenders.
+
+44
+00:03:03,378 --> 00:03:07,827
+Bearings need a light, purpose made oil that adds almost no drag.
+
+45
+00:03:07,827 --> 00:03:09,538
+Two things go wrong here.
+
+46
+00:03:09,538 --> 00:03:11,934
+The first is running a bearing dry.
+
+47
+00:03:11,934 --> 00:03:18,504
+That often happens when someone flushes it with solvent to clean it and forgets to oil it again.
+
+48
+00:03:18,504 --> 00:03:21,721
+The balls then run on bare steel and wear fast.
+
+49
+00:03:21,721 --> 00:03:26,923
+The second is using a heavy household lubricant or a water dispersant spray.
+
+50
+00:03:26,923 --> 00:03:28,634
+Thick oils drag at speed.
+
+51
+00:03:28,634 --> 00:03:33,425
+Very thin sprays evaporate within a session and leave the bearing dry.
+
+52
+00:03:33,425 --> 00:03:35,410
+Both tend to hold on to dust.
+
+53
+00:03:35,410 --> 00:03:39,311
+One drop of proper skate oil per bearing is all you need.
+
+54
+00:03:39,311 --> 00:03:41,433
+More oil is slower, not faster.
+
+55
+00:03:42,133 --> 00:03:44,198
+This one fools a lot of skaters.
+
+56
+00:03:44,198 --> 00:03:50,716
+Speed bearings sit either side of a spacer, so the axle can be done up firmly without squeezing them.
+
+57
+00:03:50,716 --> 00:03:54,716
+On the left there is no spacer, and the axle is clamped tight.
+
+58
+00:03:54,716 --> 00:03:58,653
+The two bearings are pressed together until they barely turn.
+
+59
+00:03:58,653 --> 00:04:04,203
+The wheel spins for only a second or two, even though the bearings are perfectly good.
+
+60
+00:04:04,203 --> 00:04:08,913
+On the right, the blue spacer carries the load, and the wheel spins free.
+
+61
+00:04:08,913 --> 00:04:13,818
+So back the axle off until the wheel spins freely without side to side play.
+
+62
+00:04:13,818 --> 00:04:17,109
+And always run the correct spacer inside the wheel.
+
+63
+00:04:17,809 --> 00:04:23,002
+Steel bearings that meet water without being dried and oiled again will rust.
+
+64
+00:04:23,002 --> 00:04:26,712
+Rust feels rough and gritty, and it gets worse quickly.
+
+65
+00:04:26,712 --> 00:04:30,286
+Caught early, a rusty bearing can sometimes be saved.
+
+66
+00:04:30,286 --> 00:04:33,929
+Once the balls are pitted, the roughness is permanent.
+
+67
+00:04:33,929 --> 00:04:42,764
+Ceramic balls do not rust, but the races are still steel, so even a ceramic set needs drying and a drop of oil after a wet session.
+
+68
+00:04:42,764 --> 00:04:45,597
+Next, not every slow skate is the bearing.
+
+69
+00:04:45,597 --> 00:04:52,679
+A worn wheel, a slightly bent frame, or a wheel that kisses the frame wall will scrape and slow you down.
+
+70
+00:04:52,679 --> 00:04:54,702
+Finally, bearings do wear out.
+
+71
+00:04:54,702 --> 00:05:00,367
+A worn bearing feels notchy when you turn it slowly, and no cleaning brings it back.
+
+72
+00:05:01,067 --> 00:05:06,686
+Put it together and you have a routine that finds almost any slow skate in a few minutes.
+
+73
+00:05:06,686 --> 00:05:09,969
+First, spin each wheel and note which ones are slow.
+
+74
+00:05:09,969 --> 00:05:13,441
+Second, loosen the axle on a slow wheel and spin again.
+
+75
+00:05:13,441 --> 00:05:15,903
+If it frees up, the axle was too tight.
+
+76
+00:05:15,903 --> 00:05:18,617
+Third, check for a wheel rubbing the frame.
+
+77
+00:05:18,617 --> 00:05:22,657
+Fourth, take the bearing out and turn it slowly in your fingers.
+
+78
+00:05:22,657 --> 00:05:24,740
+Feel for grit, roughness or rust.
+
+79
+00:05:24,740 --> 00:05:28,086
+Fifth, clean and oil a gritty bearing and test again.
+
+80
+00:05:28,086 --> 00:05:31,116
+If it is smooth and quiet, you have your answer.
+
+81
+00:05:31,116 --> 00:05:34,462
+If it still feels notchy, it is time for a fresh set.
+
+82
+00:05:35,162 --> 00:05:36,960
+The honest rule is simple.
+
+83
+00:05:36,960 --> 00:05:40,487
+Dirt and old oil can be cleaned, but damage cannot.
+
+84
+00:05:40,487 --> 00:05:48,785
+A bearing that is merely dirty, dry or badly oiled will come back to life with a proper clean and one drop of skate oil.
+
+85
+00:05:48,785 --> 00:05:55,424
+A bearing that is rusted through, pitted or notchy is worn out, and no amount of care will help.
+
+86
+00:05:55,424 --> 00:05:58,052
+Replacing a tired set is not a defeat.
+
+87
+00:05:58,052 --> 00:06:01,371
+It is the cheapest speed you will ever buy back.
+
+88
+00:06:01,371 --> 00:06:06,972
+If you do need new bearings, most inline speed wheels take the standard 608 size.
+
+89
+00:06:06,972 --> 00:06:11,536
+A pair of four wheel skates needs sixteen bearings, two per wheel.
+
+90
+00:06:11,536 --> 00:06:14,372
+Match the set to how and where you skate.
+
+91
+00:06:15,072 --> 00:06:18,883
+Slow skates are rarely a mystery once you stop guessing.
+
+92
+00:06:18,883 --> 00:06:20,108
+Run the spin test.
+
+93
+00:06:20,108 --> 00:06:22,354
+Work through the causes in order.
+
+94
+00:06:22,354 --> 00:06:27,730
+Most of the time the fix is a clean, one correct drop of oil, or a looser axle.
+
+95
+00:06:27,730 --> 00:06:32,630
+And when the steel is truly done, a fresh set gives you your glide back.
+
+96
+00:06:32,630 --> 00:06:40,184
+The full troubleshooting guide, with the symptom list and answers to common questions, is on the LiveLica blog.
+
+97
+00:06:40,184 --> 00:06:42,294
+The link is in the description.
