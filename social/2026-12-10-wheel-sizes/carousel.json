@@ -1,0 +1,46 @@
+{
+ "tag": "INLINE WHEELS",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Which wheel size should you skate?",
+   "sub": "90mm to 125mm, explained skater to skater"
+  },
+  {
+   "type": "diagram",
+   "title": "Match the wheel size to what you skate",
+   "svg_index": 2,
+   "caption": "Start from track, road or marathon, then pick a size."
+  },
+  {
+   "type": "point",
+   "title": "90mm for control",
+   "body": "Low, quick to spin up and nimble. A good fit for tight tracks, younger racers and anyone who wants stability while technique settles."
+  },
+  {
+   "type": "point",
+   "title": "100mm if you are unsure",
+   "body": "Rolls noticeably better than 90mm but still accelerates well. For a developing skater, a 100mm setup is rarely the wrong answer."
+  },
+  {
+   "type": "point",
+   "title": "110mm and 125mm for the road",
+   "body": "110mm is the standard race wheel and carries serious speed. 125mm, three to a frame, gives the longest roll on smooth road."
+  },
+  {
+   "type": "point",
+   "title": "Hardness decides grip",
+   "body": "XFirm grips more and forgives rough or warm roads. XXFirm rolls more freely and lasts longer on smooth surfaces."
+  },
+  {
+   "type": "quote",
+   "text": "Choose the frame and wheel size together."
+  },
+  {
+   "type": "cta",
+   "title": "The full sizing guide and a four step method",
+   "body": "Link in bio"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "tag": "INLINE GEAR",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Buying a gift for a speed skater?",
+   "sub": "What gets used, and what to leave to them"
+  },
+  {
+   "type": "point",
+   "title": "Buy what they are running out of",
+   "body": "Bearing oil is the gift that always gets opened. Nobody treats themselves to it, and dry bearings lose speed on every push."
+  },
+  {
+   "type": "diagram",
+   "title": "Three kinds of skater gift",
+   "svg_index": 1,
+   "caption": "Gifts sorted by how much you need to know first."
+  },
+  {
+   "type": "point",
+   "title": "Bearings are safe for inline skates",
+   "body": "Inline speed wheels almost all take the standard 608 bearing, and four wheel skates need sixteen. For quads, check the axle size first, as many run 627."
+  },
+  {
+   "type": "point",
+   "title": "Gloves need one size and one warning",
+   "body": "LiveLica Skate Gloves come in XS, S and L with no medium. They are training gloves, so short track racers on ice need cut resistant gloves instead."
+  },
+  {
+   "type": "point",
+   "title": "Helmets and race suits need one number",
+   "body": "For a helmet, measure head circumference just above the ears. For a race suit, ask for their actual suit size, not their clothing size."
+  },
+  {
+   "type": "point",
+   "title": "Leave boots, frames and wheels to them",
+   "body": "These depend on fit, mounting, surface and body weight. The kinder gift is to ask what they have been putting off and buy exactly that."
+  },
+  {
+   "type": "cta",
+   "title": "Every gift sorted by how safe it is to buy",
+   "body": "Link in bio"
+  }
+ ]
+}

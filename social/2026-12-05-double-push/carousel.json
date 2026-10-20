@@ -1,0 +1,46 @@
+{
+ "tag": "INLINE TECHNIQUE",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Your stride has a dead spot",
+   "sub": "How the double push turns it into drive"
+  },
+  {
+   "type": "point",
+   "title": "Two pushes, one leg",
+   "body": "Set the skate down slightly inside your body on an inside edge, push inward briefly, then roll across to the outside edge and push out."
+  },
+  {
+   "type": "diagram",
+   "title": "Single push vs double push, top down",
+   "svg_index": 0,
+   "caption": "The double push curves inward first, then rolls across and pushes outward."
+  },
+  {
+   "type": "point",
+   "title": "The inside edge is the secret",
+   "body": "Learning to place the skate inside your track and trust the inside edge is the biggest hurdle. It takes weeks, not days."
+  },
+  {
+   "type": "point",
+   "title": "Roll, do not flick",
+   "body": "Relax the ankle and let the wheel roll from inside edge, through flat, to outside edge. The two pushes should feel like one sweep."
+  },
+  {
+   "type": "point",
+   "title": "Save it for the straights",
+   "body": "In corners you cross over. The skill is coming out of the bend straight back into a connected double push."
+  },
+  {
+   "type": "quote",
+   "text": "Speed is the last thing you add"
+  },
+  {
+   "type": "cta",
+   "title": "The full step by step progression and common mistakes",
+   "body": "Link in bio"
+  }
+ ]
+}

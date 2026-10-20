@@ -1,0 +1,46 @@
+{
+ "tag": "BEARING GUIDE",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Does ABEC 9 make you faster?",
+   "sub": "What the number on the box really tells you"
+  },
+  {
+   "type": "point",
+   "title": "ABEC grades precision",
+   "body": "ABEC is a scale for how precisely a bearing is made. A higher grade means tighter tolerances and a truer bearing. It says nothing about how fast it feels under a skater."
+  },
+  {
+   "type": "diagram",
+   "title": "ABEC and ISO are one ladder",
+   "svg_index": 1,
+   "caption": "ABEC counts up and the ISO P class counts down as tolerances get tighter."
+  },
+  {
+   "type": "point",
+   "title": "What the number ignores",
+   "body": "ABEC does not grade the steel, the ball material, the cage, the seals or the lubricant. Those are the parts that shape how a bearing rolls."
+  },
+  {
+   "type": "point",
+   "title": "Precision is not speed",
+   "body": "At skating speeds the gap between grades makes almost no difference. What you feel is materials, smooth surfaces, oil and clean bearings."
+  },
+  {
+   "type": "point",
+   "title": "Above ABEC 9",
+   "body": "Numbers above 9 sit beyond the official grades. Read ABEC 11 as a maker signalling a high precision bearing, then look at the build."
+  },
+  {
+   "type": "quote",
+   "text": "Care beats grade every time over a season."
+  },
+  {
+   "type": "cta",
+   "title": "Choose bearings without chasing a number",
+   "body": "Link in bio"
+  }
+ ]
+}

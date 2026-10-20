@@ -1,0 +1,46 @@
+{
+ "tag": "SHORT TRACK GEAR",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Are your short track boots finished?",
+   "sub": "Judge the boot by how it holds you, not its age"
+  },
+  {
+   "type": "point",
+   "title": "Carbon rarely looks dead",
+   "body": "A carbon boot keeps its shape and quietly loses stiffness. You feel it first: a vague push, and lacing tighter each week to get control back."
+  },
+  {
+   "type": "diagram",
+   "title": "The heel hold check",
+   "svg_index": 1,
+   "caption": "Rise onto the ball of your foot as if pushing. Your heel should stay seated."
+  },
+  {
+   "type": "point",
+   "title": "The twist check",
+   "body": "Gently twist the cuff against the sole. A good shell barely moves. The left boot usually softens first, so check both."
+  },
+  {
+   "type": "point",
+   "title": "The mounting area check",
+   "body": "With blades off, look for cracks from bolt holes, oval holes or a spongy sole. Treat any crack there as a stop sign."
+  },
+  {
+   "type": "point",
+   "title": "Rule out the cheap fixes",
+   "body": "Tired laces, a packed footbed or a loose lacing pattern feel just like a soft boot. Try those first."
+  },
+  {
+   "type": "quote",
+   "text": "Start cheap. Laces first, always."
+  },
+  {
+   "type": "cta",
+   "title": "All five checks and what carries over",
+   "body": "Link in bio"
+  }
+ ]
+}
