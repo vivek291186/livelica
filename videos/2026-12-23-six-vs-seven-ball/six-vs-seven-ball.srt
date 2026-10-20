@@ -1,0 +1,427 @@
+1
+00:00:00,000 --> 00:00:06,978
+By the end of this video, you will know whether a six ball or a seven ball bearing belongs in your wheels.
+
+2
+00:00:06,978 --> 00:00:11,455
+You will also know what you gain and what you give up with each one.
+
+3
+00:00:11,455 --> 00:00:15,603
+Most skaters talk about ceramic against steel, or ABEC numbers.
+
+4
+00:00:15,603 --> 00:00:17,775
+Ball count almost never comes up.
+
+5
+00:00:17,775 --> 00:00:21,923
+Yet it is one of the clearest choices a bearing maker can make.
+
+6
+00:00:21,923 --> 00:00:24,886
+A standard skate bearing carries seven balls.
+
+7
+00:00:24,886 --> 00:00:28,112
+Some of the fastest race bearings carry only six.
+
+8
+00:00:28,112 --> 00:00:31,272
+That one change touches friction, load and roll.
+
+9
+00:00:31,272 --> 00:00:34,366
+It even changes which skater the bearing suits.
+
+10
+00:00:35,066 --> 00:00:37,907
+First, picture what a bearing actually is.
+
+11
+00:00:37,907 --> 00:00:40,815
+It is a small sandwich of steel or ceramic.
+
+12
+00:00:40,815 --> 00:00:43,588
+There is an outer ring and an inner ring.
+
+13
+00:00:43,588 --> 00:00:45,956
+Together they are called the races.
+
+14
+00:00:45,956 --> 00:00:48,188
+Between them sits a row of balls.
+
+15
+00:00:48,188 --> 00:00:50,758
+A cage holds those balls evenly apart.
+
+16
+00:00:50,758 --> 00:00:54,816
+Seals or shields cover the sides to keep out dust and water.
+
+17
+00:00:54,816 --> 00:00:58,874
+When your wheel turns, the balls roll between the two races.
+
+18
+00:00:58,874 --> 00:01:03,609
+That rolling, rather than sliding, is what lets the wheel spin freely.
+
+19
+00:01:04,309 --> 00:01:09,733
+Almost every inline and short track speed wheel uses the same size bearing.
+
+20
+00:01:09,733 --> 00:01:11,252
+It is called the 608.
+
+21
+00:01:11,252 --> 00:01:18,557
+It measures 8 millimetres across the bore, 22 millimetres across the outside, and 7 millimetres wide.
+
+22
+00:01:18,557 --> 00:01:21,884
+Many quad wheels take the smaller 627 instead.
+
+23
+00:01:21,884 --> 00:01:26,440
+That is a different bearing, so check your axle before you buy.
+
+24
+00:01:26,440 --> 00:01:30,997
+A pair of four wheel inline speed skates uses sixteen bearings.
+
+25
+00:01:30,997 --> 00:01:34,034
+That is two per wheel across eight wheels.
+
+26
+00:01:34,034 --> 00:01:39,676
+Because the outside size is fixed, the interesting engineering happens inside.
+
+27
+00:01:39,676 --> 00:01:46,185
+That means the ball material, the quality of the races, and how many balls the maker fits.
+
+28
+00:01:46,885 --> 00:01:49,642
+Here are the two layouts side by side.
+
+29
+00:01:49,642 --> 00:01:53,053
+On the left is the standard seven ball bearing.
+
+30
+00:01:53,053 --> 00:01:55,593
+On the right is a six ball bearing.
+
+31
+00:01:55,593 --> 00:01:57,334
+Look at the outer shell.
+
+32
+00:01:57,334 --> 00:01:59,076
+It is identical on both.
+
+33
+00:01:59,076 --> 00:02:03,140
+Both are the same 608 size, so both fit the same wheels.
+
+34
+00:02:03,140 --> 00:02:05,317
+The only difference is inside.
+
+35
+00:02:05,317 --> 00:02:10,832
+The six ball bearing carries fewer balls, and each of those balls is larger.
+
+36
+00:02:11,532 --> 00:02:17,682
+Seven balls is the layout in most skate bearings, from budget sets to high grade race steel.
+
+37
+00:02:17,682 --> 00:02:20,690
+There is a good reason it became the default.
+
+38
+00:02:20,690 --> 00:02:24,835
+Seven balls spread your weight across seven points of contact.
+
+39
+00:02:24,835 --> 00:02:26,907
+So each ball carries less load.
+
+40
+00:02:26,907 --> 00:02:33,191
+That makes the bearing tough, forgiving and stable, even under a heavy or hard pushing skater.
+
+41
+00:02:33,191 --> 00:02:37,336
+It copes well with rough technique, kerb strikes and landings.
+
+42
+00:02:37,336 --> 00:02:38,606
+The trade is small.
+
+43
+00:02:38,606 --> 00:02:41,614
+Every ball creates a tiny amount of friction.
+
+44
+00:02:41,614 --> 00:02:44,756
+Seven balls means seven of those contact zones.
+
+45
+00:02:44,756 --> 00:02:47,764
+For most skaters, that friction is invisible.
+
+46
+00:02:47,764 --> 00:02:49,970
+The durability is worth far more.
+
+47
+00:02:50,670 --> 00:02:53,913
+Six ball bearings take a different route to speed.
+
+48
+00:02:53,913 --> 00:02:57,869
+The maker fits one fewer ball, which removes a contact point.
+
+49
+00:02:57,869 --> 00:03:00,982
+Fewer contact points mean less rolling friction.
+
+50
+00:03:00,982 --> 00:03:06,235
+So the wheel spins more freely, and it holds its roll for longer after each push.
+
+51
+00:03:06,235 --> 00:03:12,590
+To keep the bearing strong without that missing ball, the remaining balls are usually made larger.
+
+52
+00:03:12,590 --> 00:03:16,806
+That spreads the load across a bigger contact patch on each ball.
+
+53
+00:03:16,806 --> 00:03:19,984
+Six ball bearings come in both ceramic and steel.
+
+54
+00:03:19,984 --> 00:03:25,561
+They are still standard 608 bearings, so they drop straight into your existing wheels.
+
+55
+00:03:26,261 --> 00:03:28,358
+This chart shows the principle.
+
+56
+00:03:28,358 --> 00:03:31,131
+The bars show relative internal friction.
+
+57
+00:03:31,131 --> 00:03:34,310
+They are an illustration, not a measured value.
+
+58
+00:03:34,310 --> 00:03:39,450
+The seven ball bearing has more contact zones, so it has a little more drag.
+
+59
+00:03:39,450 --> 00:03:43,509
+The six ball bearing has one fewer, so it rolls more freely.
+
+60
+00:03:43,509 --> 00:03:47,094
+Removing a ball removes a source of rolling friction.
+
+61
+00:03:47,094 --> 00:03:50,476
+That is the whole idea behind the six ball layout.
+
+62
+00:03:51,176 --> 00:03:53,183
+Nothing in bearings comes free.
+
+63
+00:03:53,183 --> 00:03:58,235
+With one fewer ball, each remaining ball carries a little more of your weight.
+
+64
+00:03:58,235 --> 00:04:00,437
+That shifts who the bearing suits.
+
+65
+00:04:00,437 --> 00:04:06,720
+A six ball set rewards a smooth, controlled skater who loads the wheels evenly and lands cleanly.
+
+66
+00:04:06,720 --> 00:04:09,310
+It suits lighter riders especially well.
+
+67
+00:04:09,310 --> 00:04:16,759
+If you are heavier, or still building a settled stride, a quality seven ball bearing will usually make you happier.
+
+68
+00:04:16,759 --> 00:04:19,868
+And in the long run it will not make you slower.
+
+69
+00:04:19,868 --> 00:04:25,438
+The extra ball gives you strength and forgiveness while your technique comes together.
+
+70
+00:04:25,438 --> 00:04:27,834
+So ball count is not better or worse.
+
+71
+00:04:27,834 --> 00:04:29,648
+It is a match to the skater.
+
+72
+00:04:30,348 --> 00:04:35,639
+Once you know a six ball layout suits you, you still choose the ball material.
+
+73
+00:04:35,639 --> 00:04:38,218
+Steel is tough, cheaper and forgiving.
+
+74
+00:04:38,218 --> 00:04:43,645
+A six ball steel bearing gives you the free spin without stepping up to ceramic.
+
+75
+00:04:43,645 --> 00:04:46,834
+That makes it a smart pick for a lighter racer.
+
+76
+00:04:46,834 --> 00:04:48,259
+Ceramic goes further.
+
+77
+00:04:48,259 --> 00:04:52,669
+Silicon nitride balls are harder, rounder and lighter than steel.
+
+78
+00:04:52,669 --> 00:04:58,096
+They do not gall against the steel races under heat, the way steel on steel can.
+
+79
+00:04:58,096 --> 00:05:05,627
+So a ceramic bearing runs cooler on long efforts, and holds its speed better through the second half of a race.
+
+80
+00:05:05,627 --> 00:05:10,037
+Six ball ceramic is about as free a roll as a 608 bearing offers.
+
+81
+00:05:10,037 --> 00:05:13,769
+It is aimed at experienced racers with clean technique.
+
+82
+00:05:14,469 --> 00:05:16,222
+Here is the honest answer.
+
+83
+00:05:16,222 --> 00:05:17,502
+Ball count is real.
+
+84
+00:05:17,502 --> 00:05:23,165
+On a smooth rider, it can free up the spin in a way you can feel on a long roll out.
+
+85
+00:05:23,165 --> 00:05:26,469
+But it is a fine adjustment, not a magic upgrade.
+
+86
+00:05:26,469 --> 00:05:31,592
+Your technique, your position and your wheels will move your times far more.
+
+87
+00:05:31,592 --> 00:05:35,030
+So will how clean and well oiled your bearings are.
+
+88
+00:05:35,030 --> 00:05:39,277
+A clean six ball bearing will beat a dirty, dry seven ball one.
+
+89
+00:05:39,277 --> 00:05:44,738
+And a clean seven ball bearing will beat a neglected six ball one just as easily.
+
+90
+00:05:44,738 --> 00:05:47,502
+Treat ball count as the last few percent.
+
+91
+00:05:47,502 --> 00:05:54,648
+If you are earlier in your skating, put your money into wheels, a proper frame and good maintenance first.
+
+92
+00:05:55,348 --> 00:05:59,187
+Start with an honest look at your weight and your stride.
+
+93
+00:05:59,187 --> 00:06:04,779
+If you are light and skate smoothly, a six ball set is a real upgrade you can feel.
+
+94
+00:06:04,779 --> 00:06:13,199
+If you are heavier, still developing, or you want one set that does everything, a strong seven ball bearing is the wiser buy.
+
+95
+00:06:13,199 --> 00:06:14,883
+Then choose the material.
+
+96
+00:06:14,883 --> 00:06:16,904
+Steel for toughness and value.
+
+97
+00:06:16,904 --> 00:06:20,542
+Ceramic if you race seriously and look after your kit.
+
+98
+00:06:20,542 --> 00:06:24,112
+Whatever you choose, keep it clean and lightly oiled.
+
+99
+00:06:24,112 --> 00:06:28,020
+One drop of light skate oil per bearing is the sweet spot.
+
+100
+00:06:28,020 --> 00:06:33,005
+More oil is not faster, because a flooded bearing collects dust and drags.
+
+101
+00:06:33,005 --> 00:06:37,788
+Clean after wet or dusty sessions, and store your skates somewhere dry.
+
+102
+00:06:38,487 --> 00:06:39,600
+So remember this.
+
+103
+00:06:39,600 --> 00:06:42,611
+Seven balls give you strength and forgiveness.
+
+104
+00:06:42,611 --> 00:06:46,145
+Six balls give a freer roll to a light, smooth skater.
+
+105
+00:06:46,145 --> 00:06:52,035
+Pick the layout that matches your weight and technique, not the one with the bolder claim.
+
+106
+00:06:52,035 --> 00:06:58,317
+The full guide, with answers to common questions on fit, oil and value, is on the LiveLica blog.
+
+107
+00:06:58,317 --> 00:07:00,346
+The link is in the description.

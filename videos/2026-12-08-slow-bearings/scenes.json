@@ -1,0 +1,116 @@
+{
+  "title": "Why Are My Skate Bearings Slow? A Troubleshooting Guide to Drag, Noise and Grinding",
+  "url": "https://www.livelica.com/blogs/inline-speed-skating/why-are-my-skate-bearings-slow-a-troubleshooting-guide-to-drag-noise-and-grinding",
+  "thumbnail_text": "Slow skates? Find the real cause first",
+  "article_html": "article.html",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Why Are My Skate Bearings Slow?",
+      "sub": "Find the real cause of drag, noise and grinding",
+      "chapter": "Slow skates are a symptom",
+      "narration": "If your skates feel slow, this guide shows you how to find out why, and how to fix it. You will learn a one minute spin test, the six usual causes of drag, and when a clean, a drop of oil or a new set is the honest answer. You push off, take a few strides, and the skate just will not run. Maybe you hear a dry rattle with every turn of the wheel. Almost every skater blames the bearings first. Sometimes that is right. Very often, though, the bearings are fine and something around them is the real problem."
+    },
+    {
+      "type": "points",
+      "heading": "Fast is normal, slow is a symptom",
+      "bullets": [
+        "A healthy bearing adds almost no friction",
+        "Slow means friction has gone up somewhere",
+        "Do not throw new bearings at the problem",
+        "Diagnose first, then fix"
+      ],
+      "chapter": "Diagnose before you fix",
+      "narration": "A healthy bearing does almost nothing. It lets the wheel spin around a fixed axle with as little friction as the steel and the oil allow. When a skate slows down, friction has gone up somewhere. Your job is to find where. The common mistake is to buy new bearings before checking whether the bearings were ever the issue. A wheel rubbing the frame will not be fixed by new bearings. Neither will an axle done up so tight it crushes the whole assembly. So diagnose first, then fix."
+    },
+    {
+      "type": "diagram",
+      "heading": "The spin test",
+      "svg_index": 0,
+      "chapter": "The spin test",
+      "narration": "The quickest way to narrow things down takes about a minute per wheel. Flip the skate over. Give each wheel a firm flick with your hand. Then watch and listen. A good wheel spins smoothly for several seconds and coasts quietly to a stop. If it stops almost at once, think dirt, a dry bearing or a tight axle. If it grinds or rattles, think grit inside or worn balls. If it wobbles or scrapes, the wheel or frame is rubbing. Fix the cause, then test the same wheel again. And test every wheel on both skates, because one bad wheel is easy to miss."
+    },
+    {
+      "type": "points",
+      "heading": "Symptom, cause and fix",
+      "bullets": [
+        "Stops fast, no noise: axle or spacer",
+        "Dry hiss or grinding: grit inside",
+        "Slow right after oiling: wrong oil",
+        "Notchy even when clean: worn out"
+      ],
+      "chapter": "Symptoms at a glance",
+      "narration": "Here is a short list for when you are trackside with a slow skate and only a few minutes. A wheel that stops almost at once with no noise usually has an over tightened axle or a missing spacer. Check those before you touch the bearings. A dry hiss or grinding means grit inside. Clean it, dry it fully, then add one drop of skate oil. If it went slow right after oiling, you used too much oil or the wrong oil. A rough, gritty feel after a wet session is early rust. A scuffing sound on one wheel means it is touching the frame or badly worn. And a bearing that feels notchy when turned slowly, even when clean, is worn out."
+    },
+    {
+      "type": "diagram",
+      "heading": "Dirt and grit inside the bearing",
+      "svg_index": 1,
+      "chapter": "Dirt and grit",
+      "narration": "Dirt is the most common cause by a wide margin. Skating outdoors pulls fine dust, sand and road grime past the shields. There it mixes with the oil to form a grinding paste. On the left, the balls roll freely on a thin film of oil. On the right, grit sits between the balls and the races. The bearing still turns, but every ball is rolling through grit. That feels like drag and sounds like a dry hiss. Indoor skaters are not safe either, since fine floor dust gets in over time. In India, dry season dust and the grime left after monsoon puddles are the two big offenders."
+    },
+    {
+      "type": "points",
+      "heading": "The wrong oil, or no oil",
+      "bullets": [
+        "Dry bearings run on bare steel",
+        "Heavy oils drag at speed",
+        "Thin sprays evaporate in one session",
+        "One drop of skate oil per bearing"
+      ],
+      "chapter": "Wrong oil or no oil",
+      "narration": "Bearings need a light, purpose made oil that adds almost no drag. Two things go wrong here. The first is running a bearing dry. That often happens when someone flushes it with solvent to clean it and forgets to oil it again. The balls then run on bare steel and wear fast. The second is using a heavy household lubricant or a water dispersant spray. Thick oils drag at speed. Very thin sprays evaporate within a session and leave the bearing dry. Both tend to hold on to dust. One drop of proper skate oil per bearing is all you need. More oil is slower, not faster."
+    },
+    {
+      "type": "diagram",
+      "heading": "Axle tension and the spacer",
+      "svg_index": 2,
+      "chapter": "Over tightened axles",
+      "narration": "This one fools a lot of skaters. Speed bearings sit either side of a spacer, so the axle can be done up firmly without squeezing them. On the left there is no spacer, and the axle is clamped tight. The two bearings are pressed together until they barely turn. The wheel spins for only a second or two, even though the bearings are perfectly good. On the right, the blue spacer carries the load, and the wheel spins free. So back the axle off until the wheel spins freely without side to side play. And always run the correct spacer inside the wheel."
+    },
+    {
+      "type": "points",
+      "heading": "Rust, rubbing and worn bearings",
+      "bullets": [
+        "Wet steel rusts on balls and races",
+        "Ceramic sets still have steel races",
+        "A scuff often means a rubbing wheel",
+        "Notchy and smooth never return: worn out"
+      ],
+      "chapter": "Rust, rubbing and wear",
+      "narration": "Steel bearings that meet water without being dried and oiled again will rust. Rust feels rough and gritty, and it gets worse quickly. Caught early, a rusty bearing can sometimes be saved. Once the balls are pitted, the roughness is permanent. Ceramic balls do not rust, but the races are still steel, so even a ceramic set needs drying and a drop of oil after a wet session. Next, not every slow skate is the bearing. A worn wheel, a slightly bent frame, or a wheel that kisses the frame wall will scrape and slow you down. Finally, bearings do wear out. A worn bearing feels notchy when you turn it slowly, and no cleaning brings it back."
+    },
+    {
+      "type": "points",
+      "heading": "Five checks, in order",
+      "bullets": [
+        "Spin every wheel, note the slow ones",
+        "Loosen the axle and spin again",
+        "Look for a wheel rubbing the frame",
+        "Feel the bearing for grit or rust",
+        "Clean, oil and test again"
+      ],
+      "chapter": "A simple order of checks",
+      "narration": "Put it together and you have a routine that finds almost any slow skate in a few minutes. First, spin each wheel and note which ones are slow. Second, loosen the axle on a slow wheel and spin again. If it frees up, the axle was too tight. Third, check for a wheel rubbing the frame. Fourth, take the bearing out and turn it slowly in your fingers. Feel for grit, roughness or rust. Fifth, clean and oil a gritty bearing and test again. If it is smooth and quiet, you have your answer. If it still feels notchy, it is time for a fresh set."
+    },
+    {
+      "type": "points",
+      "heading": "Clean it or replace it?",
+      "bullets": [
+        "Dirt and old oil can be cleaned",
+        "Rust, pitting and notches cannot",
+        "Most inline wheels take 608 bearings",
+        "Sixteen bearings for two four wheel skates"
+      ],
+      "chapter": "Clean or replace",
+      "narration": "The honest rule is simple. Dirt and old oil can be cleaned, but damage cannot. A bearing that is merely dirty, dry or badly oiled will come back to life with a proper clean and one drop of skate oil. A bearing that is rusted through, pitted or notchy is worn out, and no amount of care will help. Replacing a tired set is not a defeat. It is the cheapest speed you will ever buy back. If you do need new bearings, most inline speed wheels take the standard 608 size. A pair of four wheel skates needs sixteen bearings, two per wheel. Match the set to how and where you skate."
+    },
+    {
+      "type": "end",
+      "heading": "Run the spin test before you change anything",
+      "sub": "Full guide at livelica.com, link in the description",
+      "chapter": "Recap",
+      "narration": "Slow skates are rarely a mystery once you stop guessing. Run the spin test. Work through the causes in order. Most of the time the fix is a clean, one correct drop of oil, or a looser axle. And when the steel is truly done, a fresh set gives you your glide back. The full troubleshooting guide, with the symptom list and answers to common questions, is on the LiveLica blog. The link is in the description."
+    }
+  ]
+}

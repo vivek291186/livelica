@@ -1,0 +1,46 @@
+{
+ "tag": "BEARING GUIDE",
+ "article_html": "article.html",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Six balls or seven: which is faster?",
+   "sub": "What ball count changes inside a bearing"
+  },
+  {
+   "type": "point",
+   "title": "Seven balls is the standard",
+   "body": "Most skate bearings carry seven balls. They spread your weight across seven contact points, so the bearing stays tough and forgiving under a hard push."
+  },
+  {
+   "type": "diagram",
+   "title": "Same 608 shell, new inside",
+   "svg_index": 0,
+   "caption": "A six ball bearing fits fewer, larger balls inside the same 608 race."
+  },
+  {
+   "type": "point",
+   "title": "Six balls means less friction",
+   "body": "One fewer ball removes a contact point, so the wheel spins more freely and holds its roll longer. The balls are made larger to keep strength up."
+  },
+  {
+   "type": "point",
+   "title": "Match the layout to the skater",
+   "body": "Six ball sets reward light, smooth skaters who land cleanly. Heavier or developing skaters are usually happier on a quality seven ball bearing."
+  },
+  {
+   "type": "point",
+   "title": "Clean beats ball count",
+   "body": "A dirty seven ball bearing kept dry will always lose to a clean six ball one. One drop of light skate oil per bearing is the sweet spot."
+  },
+  {
+   "type": "quote",
+   "text": "Treat ball count as the last few percent."
+  },
+  {
+   "type": "cta",
+   "title": "The full guide to choosing your next set",
+   "body": "Link in bio"
+  }
+ ]
+}
