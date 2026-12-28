@@ -4,7 +4,7 @@ Media for livelica.com: narrated YouTube videos made from blog posts.
 
 - renderer/make_video.py renders a video from a scenes.json file
 
-- renderer/render_carousel.py renders 1080x1350 Instagram and Facebook carousels from a carousel.json file
+- renderer/render_carousel.py renders 1080x1350 Instagram and Facebook carousels from a carousel.json file, in one of 7 rotating themes (ice, volt, sunset, paper, grid, lanes, mono) picked by the "date" field
 - renderer/render_short.py renders 1080x1920 vertical product videos for Shorts and Reels, with burned-in captions
 
 
