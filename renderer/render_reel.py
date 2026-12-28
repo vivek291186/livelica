@@ -14,10 +14,12 @@ reel.json:
   "cta": "SHOP AT LIVELICA.COM"                           # optional end line
 }
 Writes out_dir/reel.mp4 (1080x1920, 30 fps, 10 s, AAC audio), out_dir/cover.jpg (a frame for the
-Reel cover) and out_dir/look.txt (theme, animation, bpm).
+Reel cover) and out_dir/look.txt (theme, animation, bpm, music genre and key).
 
-Themes come from render_themed.py (7). Animations (6) and the beat (seeded by date) rotate on
-different cycles, so the full combination repeats only after 42 days and the beat is new every day.
+Themes come from render_themed.py (7) and animations (6) rotate on different cycles. The music
+(music.py) changes genre every day across 9 styles (funk, house, trap, synthwave, afrobeat,
+breakbeat, disco, lofi, garage), rotates key on its own cycle and composes a new groove and
+melody hook from the date, so the soundtrack is different every day.
 """
 import argparse
 import datetime as dt
@@ -31,6 +33,7 @@ import numpy as np
 import soundfile as sf
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
+import music
 import render_themed as rt
 
 W, H, FPS, DUR = 1080, 1920, 30, 10.0
@@ -86,85 +89,13 @@ def look_for(day):
     o = day.toordinal()
     theme = rt.ROTATION[(o + 3) % len(rt.ROTATION)]  # never the same look as that day's image post
     anim = ANIMS[(o * 5 + 2) % len(ANIMS)]
-    rng = random.Random(o)
-    bpm = rng.choice([96, 100, 104, 108, 112, 116, 120, 124])
+    bpm = music.music_for(day)["bpm"]
     return theme, anim, bpm
 
 
 # ---------------------------------------------------------------- music
-def synth_beat(bpm, seed, dur=DUR):
-    """Original funky loop: kick, clap, swung hats, a pentatonic bass line and chord stabs."""
-    rng = random.Random(seed)
-    n = int(SR * dur)
-    out = np.zeros(n, dtype=np.float64)
-    beat = 60.0 / bpm
-    step = beat / 4
-    swing = rng.choice([0.0, 0.08, 0.14])
-    root = rng.choice([41, 43, 45, 46, 48])  # MIDI F2..C3
-    scale = [0, 3, 5, 7, 10, 12]
-    t = np.arange(int(SR * 0.6)) / SR
-
-    def hz(m):
-        return 440 * 2 ** ((m - 69) / 12)
-
-    def add(sig, at):
-        i = int(at * SR)
-        if i >= n:
-            return
-        j = min(n, i + len(sig))
-        out[i:j] += sig[:j - i]
-
-    kick = np.sin(2 * np.pi * (45 + 110 * np.exp(-t * 28)) * t) * np.exp(-t * 7)
-    kick = kick[: int(SR * .35)]
-    noise = np.random.default_rng(seed).standard_normal(len(t))
-    clap = noise * np.exp(-t * 22) * .5
-    clap = np.convolve(clap, np.ones(6) / 6, mode="same")[: int(SR * .25)]
-    hat = np.diff(noise, prepend=0) * np.exp(-t * 90) * .18
-    hat = hat[: int(SR * .06)]
-    kick_pat = rng.choice([[0, 8], [0, 7, 10], [0, 3, 8, 11], [0, 6, 8, 14]])
-    bass_pat = [rng.choice([None, 0, 0, 2, 3, 4]) if s % 2 == 0 or rng.random() < .3 else None
-                for s in range(16)]
-    bass_pat[0] = 0
-    chord_steps = rng.choice([[6, 14], [4, 12], [7, 15]])
-    chord = [root + 24 + c for c in rng.choice([[0, 3, 7, 10], [0, 4, 7, 11], [0, 5, 7, 10]])]
-
-    bars = int(dur / (beat * 4)) + 1
-    for bar in range(bars):
-        for s in range(16):
-            tt = bar * beat * 4 + s * step + (swing * step if s % 2 else 0)
-            if tt > dur - 0.4:
-                continue
-            if s in kick_pat:
-                add(kick * .9, tt)
-            if s in (4, 12):
-                add(clap, tt)
-            add(hat * (1.0 if s % 2 else .55), tt)
-            if bass_pat[s] is not None:
-                m = root + scale[bass_pat[s]]
-                ln = int(SR * step * 1.6)
-                tb = np.arange(ln) / SR
-                saw = 2 * ((tb * hz(m)) % 1) - 1
-                env = np.exp(-tb * 6) * np.minimum(1, tb * 400)
-                b = (np.sin(2 * np.pi * hz(m) * tb) * .6 + saw * .25) * env * .5
-                add(b, tt)
-            if s in chord_steps and bar >= 1:
-                ln = int(SR * .18)
-                tc = np.arange(ln) / SR
-                st = sum(np.sign(np.sin(2 * np.pi * hz(m) * tc)) for m in chord) / len(chord)
-                st = np.convolve(st, np.ones(18) / 18, mode="same") * np.exp(-tc * 14) * .22
-                add(st, tt)
-    # riser into the outro and a fade
-    rl = int(SR * 1.2)
-    tr = np.arange(rl) / SR
-    riser = np.random.default_rng(seed + 1).standard_normal(rl) * (tr / tr[-1]) ** 2 * .08
-    add(riser, dur - 2.9)
-    out = np.tanh(out * 1.4)
-    fade = np.ones(n)
-    fl = int(SR * .8)
-    fade[-fl:] = np.linspace(1, 0, fl)
-    fade[: int(SR * .02)] = np.linspace(0, 1, int(SR * .02))
-    out *= fade
-    return (out / max(1e-6, np.abs(out).max()) * .85).astype(np.float32)
+# The soundtrack comes from music.py: a different genre every day (9 rotating styles), a
+# rotating key and a freshly composed groove and melody hook, so no two Reels share a track.
 
 
 # ---------------------------------------------------------------- layers
@@ -472,18 +403,26 @@ def main():
     ap.add_argument("--theme")
     ap.add_argument("--anim")
     ap.add_argument("--bpm", type=int)
+    ap.add_argument("--genre", choices=sorted(music.GENRES))
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
     if a.list:
         for k in range(14):
             d = today + dt.timedelta(days=k)
-            print(d, *look_for(d))
+            mu = music.music_for(d)
+            print(d, *look_for(d), mu["genre"], mu["key"])
         return
     import json
     day = dt.date.fromisoformat(a.date) if a.date else today
     theme, anim, bpm = look_for(day)
     theme, anim, bpm = a.theme or theme, a.anim or anim, a.bpm or bpm
+    mu = music.music_for(day)
+    if a.genre and a.genre != mu["genre"]:
+        mu["genre"] = a.genre
+        lo, hi = music.GENRES[a.genre]["bpm"]
+        bpm = a.bpm or (lo + hi) // 2 // 2 * 2
+    mu["bpm"] = bpm
     T = rt.THEMES[theme]
     spec_path, out = Path(a.spec), Path(a.out)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
@@ -495,7 +434,7 @@ def main():
     rng = random.Random(day.toordinal())
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "beat.wav"
-        sf.write(wav, synth_beat(bpm, day.toordinal()), SR)
+        sf.write(wav, music.render(mu, DUR), SR)
         proc = subprocess.Popen(
             ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
              "-r", str(FPS), "-i", "-", "-i", str(wav), "-map", "0:v", "-map", "1:a",
@@ -503,14 +442,14 @@ def main():
              "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", str(DUR), "-movflags", "+faststart",
              str(out / "reel.mp4")], stdin=subprocess.PIPE)
         for i in range(N):
-            fr = frame_at(i, L, anim, bpm, rng)
+            fr = frame_at(i, L, anim, bpm / 2 if bpm > 140 else bpm, rng)  # visuals pulse half time on fast tracks
             if i == int(FPS * 6.0):
                 fr.save(out / "cover.jpg", quality=92)
             proc.stdin.write(fr.tobytes())
         proc.stdin.close()
         proc.wait()
-    (out / "look.txt").write_text(f"theme {theme}\nanim {anim}\nbpm {bpm}\n")
-    print(f"done: {out / 'reel.mp4'} theme={theme} anim={anim} bpm={bpm}")
+    (out / "look.txt").write_text(f"theme {theme}\nanim {anim}\nbpm {bpm}\nmusic {mu['genre']} in {mu['key']}\n")
+    print(f"done: {out / 'reel.mp4'} theme={theme} anim={anim} bpm={bpm} music={mu['genre']} {mu['key']}")
 
 
 if __name__ == "__main__":
