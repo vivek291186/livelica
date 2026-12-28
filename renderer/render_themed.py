@@ -253,7 +253,7 @@ THEMES = {
                   sticker=WHITE, sticker_w=7, band=(30, 8, 60)),
     "blueprint": dict(bg=bg_blueprint, head="SpaceGrotesk-Variable.ttf", label="SpaceGrotesk-Variable.ttf",
                       white=WHITE, accent=WHITE, accent_pill=RED, logo="white", lift=1.35,
-                      callouts=True, kicker=True),
+                      callouts=True, kicker=True, band=(8, 30, 72)),
 }
 ROTATION = ["pop", "swiss", "neon", "split", "retro", "blueprint", "classic"]
 
