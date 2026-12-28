@@ -17,6 +17,16 @@ carousel.json:
     {"type": "cta",     "title": "Full guide with the weekly plan", "body": "Link in bio"}
   ]
 }
+More slide types for the rotating post formats:
+    {"type": "myth", "myth": "Harder wheels are always faster.", "fact": "Only where grip is plentiful."}
+    {"type": "compare", "title": "A vs B", "left": {"label": "A", "items": ["...", "..."]},
+                                          "right": {"label": "B", "items": ["...", "..."]}, "caption": "optional"}
+    {"type": "checklist", "title": "Before you ...", "items": ["...", "..."]}           # 3 to 5 items
+    {"type": "steps", "title": "How to ... in three steps", "items": ["...", "..."]}    # 3 to 5 steps
+    {"type": "quiz", "question": "...?", "options": ["...", "..."]}                     # 2 to 4 options
+    {"type": "answer", "answer": "...", "body": "why"}
+    {"type": "stat", "value": "84 to 86A", "label": "...", "body": "optional"}
+Theme and format of the day: python render_carousel.py --plan YYYY-MM-DD
 Writes slide_01.jpg, slide_02.jpg ... into out_dir.
 """
 import json
@@ -174,8 +184,7 @@ def background(variant=0):
         if variant == 0:
             sd.rectangle([W - 300, 0, W, 34], fill=a + (255,))
             sd.rectangle([0, H - 34, 420, H], fill=a2 + (255,))
-            cy = int(H * 0.62)
-            sd.ellipse([W - 110, cy - 150, W + 190, cy + 150], fill=a + (255,))
+            sd.rectangle([W - 26, 0, W, H], fill=a + (255,))
         else:
             sd.rectangle([0, 0, 26, H], fill=a + (255,))
             sd.rectangle([W - 200, H - 26, W, H], fill=a2 + (255,))
@@ -397,8 +406,241 @@ def slide_cta(s, tag, idx, total):
     return img
 
 
+# ---------------------------------------------------------------------------
+# Extra slide layouts used by the rotating post formats.
+# ---------------------------------------------------------------------------
+FORMATS = ["tips", "myth_fact", "compare", "checklist", "steps", "quiz"]
+
+
+def plan(date_str):
+    """Theme and post format for a posting day. 7 themes and 6 formats, so the pairing keeps changing."""
+    import datetime
+    o = datetime.date.fromisoformat(date_str[:10]).toordinal()
+    return ROTATION[o % len(ROTATION)], FORMATS[o % len(FORMATS)]
+
+
+def panel(img, box, radius=28, alpha=16, outline=None):
+    lay = _layer()
+    ImageDraw.Draw(lay).rounded_rectangle(box, radius=radius, fill=T["text"] + (alpha,),
+                                          outline=(outline + (255,)) if outline else None, width=3 if outline else 0)
+    img = img.convert("RGBA")
+    img.alpha_composite(lay)
+    return img.convert("RGB")
+
+
+def label_pill(d, x, y, text, filled=True, col=None):
+    col = col or T["accent"]
+    f = font("semibold", 26)
+    tw = d.textlength(text, font=f)
+    if filled:
+        d.rounded_rectangle([x, y, x + tw + 44, y + 52], radius=26, fill=col)
+        d.text((x + 22, y + 11), text, font=f, fill=T["on_accent"])
+    else:
+        d.rounded_rectangle([x, y, x + tw + 44, y + 52], radius=26, outline=col, width=3)
+        d.text((x + 22, y + 11), text, font=f, fill=col)
+    return y + 52
+
+
+def slide_title(d, text, y=200, start=64, min_size=46, lines=3):
+    tf, tlines, tsize = fit(d, text, T["title"], start, min_size, W - 2 * M - 20, lines)
+    for line in tlines:
+        d.text((M, y), line, font=tf, fill=T["text"])
+        y += int(tsize * 1.16)
+    return y
+
+
+def slide_myth(s, tag, idx, total):
+    img = background(1)
+    d = ImageDraw.Draw(img)
+    mf, mlines, msize = fit(d, s["myth"], T["title"], 60, 44, W - 2 * M - 20, 4)
+    ff, flines, fsize = fit(d, s["fact"], "regular", 46, 34, W - 2 * M, 7)
+    block = 52 + 30 + len(mlines) * int(msize * 1.18) + 90 + 52 + 30 + len(flines) * int(fsize * 1.42)
+    y = max(170, (H - block) // 2)
+    label_pill(d, M, y, "MYTH", filled=False, col=T["muted"])
+    y += 82
+    for line in mlines:
+        d.text((M, y), line, font=mf, fill=T["muted"])
+        lw = d.textlength(line, font=mf)
+        d.line([(M, y + int(msize * 0.62)), (M + lw, y + int(msize * 0.62))], fill=T["accent2"] if T["accent2"] != T["text"] else T["accent"], width=5)
+        y += int(msize * 1.18)
+    y += 40
+    d.rectangle([M, y, W - M, y + 3], fill=T["dim"])
+    y += 50
+    label_pill(d, M, y, "FACT", filled=True)
+    y += 82
+    for line in flines:
+        d.text((M, y), line, font=ff, fill=T["text"])
+        y += int(fsize * 1.42)
+    chrome(d, tag, idx, total)
+    return img
+
+
+def slide_compare(s, tag, idx, total):
+    img = background(1)
+    d = ImageDraw.Draw(img)
+    tf, tlines, tsize = fit(d, s["title"], T["title"], 64, 46, W - 2 * M - 20, 3)
+    th = len(tlines) * int(tsize * 1.16)
+    gap = 24
+    cw = (W - 2 * M - gap) // 2
+    itf = font("regular", 34)
+    cols = []
+    for side in ("left", "right"):
+        c = s[side]
+        lf, llines, lsize = fit(d, c["label"], T["head"], 56, 36, cw - 56, 2)
+        items = [wrap(d, it, itf, cw - 84) for it in c.get("items", [])[:4]]
+        hgt = 44 + len(llines) * int(lsize * 1.12) + 34 + sum(len(i) * 46 + 30 for i in items) + 24
+        cols.append((lf, llines, lsize, items, hgt))
+    ch = max(c[4] for c in cols)
+    cap_h = 0
+    if s.get("caption"):
+        cap_h = 40 + len(wrap(d, s["caption"], font("medium", 32), W - 2 * M)) * 44
+    ty = max(170, (H - (th + 50 + ch + cap_h)) // 2)
+    top = ty + th + 50
+    for k, (lf, llines, lsize, items, _) in enumerate(cols):
+        x = M + k * (cw + gap)
+        img = panel(img, [x, top, x + cw, top + ch], outline=T["accent"] if k == 0 else T["accent2"])
+    d = ImageDraw.Draw(img)
+    slide_title(d, s["title"], y=ty)
+    for k, (lf, llines, lsize, items, _) in enumerate(cols):
+        x = M + k * (cw + gap)
+        col = T["accent"] if k == 0 else T["accent2"]
+        yy = top + 44
+        for line in llines:
+            d.text((x + 28, yy), line, font=lf, fill=col)
+            yy += int(lsize * 1.12)
+        yy += 34
+        for lines in items:
+            d.ellipse([x + 30, yy + 15, x + 44, yy + 29], fill=col)
+            for line in lines:
+                d.text((x + 60, yy), line, font=itf, fill=T["body"])
+                yy += 46
+            yy += 30
+    if s.get("caption"):
+        cf = font("medium", 32)
+        cy = top + ch + 40
+        for line in wrap(d, s["caption"], cf, W - 2 * M):
+            d.text((M, cy), line, font=cf, fill=T["muted"])
+            cy += 44
+    chrome(d, tag, idx, total)
+    return img
+
+
+def _list_slide(s, tag, idx, total, kind):
+    img = background(1)
+    d = ImageDraw.Draw(img)
+    itf = font("medium", 38)
+    items = [wrap(d, it, itf, W - 2 * M - 110) for it in s["items"][:5]]
+    tf, tlines, tsize = fit(d, s["title"], T["title"], 64, 46, W - 2 * M - 20, 3)
+    block = len(tlines) * int(tsize * 1.16) + 60 + sum(len(i) * 52 + 44 for i in items)
+    y = max(180, (H - block) // 2)
+    y = slide_title(d, s["title"], y=y)
+    y += 60
+    for n, lines in enumerate(items):
+        cy = y + 26
+        if kind == "check":
+            d.rounded_rectangle([M, y + 4, M + 52, y + 56], radius=12, fill=T["accent"])
+            d.line([(M + 13, y + 31), (M + 23, y + 42), (M + 40, y + 18)], fill=T["on_accent"], width=6, joint="curve")
+        else:
+            if n < len(items) - 1:
+                nxt = y + len(lines) * 52 + 44
+                d.line([(M + 27, cy), (M + 27, nxt + 26)], fill=T["dim"], width=4)
+            d.ellipse([M, y, M + 54, y + 54], fill=T["accent"])
+            d.text((M + 27, y + 27), str(n + 1), font=font("display_black", 30), fill=T["on_accent"], anchor="mm")
+        for line in lines:
+            d.text((M + 90, y + 2), line, font=itf, fill=T["text"])
+            y += 52
+        y += 44
+    chrome(d, tag, idx, total)
+    return img
+
+
+def slide_quiz(s, tag, idx, total):
+    img = background(0)
+    d = ImageDraw.Draw(img)
+    qf, qlines, qsize = fit(d, s["question"], T["head"], 84, 56, W - 2 * M - 20, 4)
+    of = font("medium", 42)
+    opts = [wrap(d, o, of, W - 2 * M - 150) for o in s["options"][:4]]
+    hgts = [48 + len(l) * 54 for l in opts]
+    block = 52 + 40 + len(qlines) * int(qsize * 1.12) + 60 + sum(h + 24 for h in hgts)
+    y0 = max(170, (H - block) // 2 - 30)
+    y = y0 + 52 + 40 + len(qlines) * int(qsize * 1.12) + 60
+    boxes = []
+    for lines, hgt in zip(opts, hgts):
+        boxes.append((y, hgt, lines))
+        y += hgt + 24
+    for (by, hgt, _) in boxes:
+        img = panel(img, [M, by, W - M, by + hgt], radius=28)
+    d = ImageDraw.Draw(img)
+    label_pill(d, M, y0, "QUICK QUIZ", filled=True)
+    y = y0 + 92
+    for line in qlines:
+        d.text((M, y), line, font=qf, fill=T["text"])
+        y += int(qsize * 1.12)
+    for n, (by, hgt, lines) in enumerate(boxes):
+        d.ellipse([M + 24, by + hgt // 2 - 30, M + 84, by + hgt // 2 + 30], outline=T["accent"], width=4)
+        d.text((M + 54, by + hgt // 2), "ABCD"[n], font=font("display_black", 32), fill=T["accent"], anchor="mm")
+        ty = by + 22
+        for line in lines:
+            d.text((M + 114, ty), line, font=of, fill=T["text"])
+            ty += 54
+    d.text((W - M, H - 170), "Swipe for the answer", font=font("semibold", 30), fill=T["text"], anchor="ra")
+    chrome(d, tag, idx, total)
+    return img
+
+
+def slide_answer(s, tag, idx, total):
+    img = background(1)
+    d = ImageDraw.Draw(img)
+    af, alines, asize = fit(d, s["answer"], T["head"], 96, 56, W - 2 * M - 20, 4)
+    bf, blines, bsize = (None, [], 0)
+    if s.get("body"):
+        bf, blines, bsize = fit(d, s["body"], "regular", 46, 34, W - 2 * M, 8)
+    block = 52 + 40 + len(alines) * int(asize * 1.12) + 50 + len(blines) * int(bsize * 1.42)
+    y = max(170, (H - block) // 2)
+    label_pill(d, M, y, "ANSWER", filled=True)
+    y += 92
+    for line in alines:
+        d.text((M, y), line, font=af, fill=T["accent"])
+        y += int(asize * 1.12)
+    y += 50
+    for line in blines:
+        d.text((M, y), line, font=bf, fill=T["body"])
+        y += int(bsize * 1.42)
+    chrome(d, tag, idx, total)
+    return img
+
+
+def slide_stat(s, tag, idx, total):
+    img = background(0)
+    d = ImageDraw.Draw(img)
+    vf, vlines, vsize = fit(d, s["value"], T["head"], 220, 110, W - 2 * M, 2)
+    lf, llines, lsize = fit(d, s.get("label", ""), T["title"], 56, 40, W - 2 * M - 20, 3)
+    bf, blines, bsize = (None, [], 0)
+    if s.get("body"):
+        bf, blines, bsize = fit(d, s["body"], "regular", 42, 32, W - 2 * M, 5)
+    block = len(vlines) * int(vsize * 1.02) + 40 + len(llines) * int(lsize * 1.16) + 50 + len(blines) * int(bsize * 1.42)
+    y = max(170, (H - block) // 2 - 20)
+    for line in vlines:
+        d.text((M, y), line, font=vf, fill=T["accent"])
+        y += int(vsize * 1.02)
+    y += 40
+    for line in llines:
+        d.text((M, y), line, font=lf, fill=T["text"])
+        y += int(lsize * 1.16)
+    y += 50
+    for line in blines:
+        d.text((M, y), line, font=bf, fill=T["body"])
+        y += int(bsize * 1.42)
+    chrome(d, tag, idx, total)
+    return img
+
+
 def main():
     import tempfile
+    if sys.argv[1] == "--plan":
+        theme, fmt = plan(sys.argv[2])
+        print(json.dumps({"date": sys.argv[2], "theme": theme, "format": fmt}))
+        return
     spec_path, out_dir = Path(sys.argv[1]), Path(sys.argv[2])
     out_dir.mkdir(parents=True, exist_ok=True)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
@@ -425,6 +667,20 @@ def main():
                 img = slide_quote(s, tag, i, total)
             elif t == "diagram":
                 img = slide_diagram(s, tag, i, total, svgs, tmp)
+            elif t == "myth":
+                img = slide_myth(s, tag, i, total)
+            elif t == "compare":
+                img = slide_compare(s, tag, i, total)
+            elif t == "checklist":
+                img = _list_slide(s, tag, i, total, "check")
+            elif t == "steps":
+                img = _list_slide(s, tag, i, total, "steps")
+            elif t == "quiz":
+                img = slide_quiz(s, tag, i, total)
+            elif t == "answer":
+                img = slide_answer(s, tag, i, total)
+            elif t == "stat":
+                img = slide_stat(s, tag, i, total)
             elif t == "photo":
                 img = slide_photo(s, tag, i, total, spec_path.parent)
             else:
